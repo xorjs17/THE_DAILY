@@ -68,10 +68,15 @@ def main():
             print(f"Feed failed ({feed_url}): {error}", file=sys.stderr)
             continue
         print(f"{feed_url}: {len(articles)} matches for {target_date}", file=sys.stderr)
+        feed_section = feed_url.rsplit("/", 1)[-1].removesuffix(".xml")
         for article in articles:
             url = urlsplit(article["url"])
             if url.scheme in ("https", "http") and url.hostname:
-                articles_by_url.setdefault((url.hostname, url.path), article)
+                collected = articles_by_url.setdefault(
+                    (url.hostname, url.path), {**article, "feed_sections": []}
+                )
+                if feed_section not in collected["feed_sections"]:
+                    collected["feed_sections"].append(feed_section)
 
     articles = sorted(articles_by_url.values(), key=lambda article: article["published_at"], reverse=True)
     counts = Counter(article["source"] for article in articles)

@@ -1,0 +1,53 @@
+name: THE DAILY BBC Collection
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 22 * * *' # 07:17 KST
+
+permissions:
+  contents: read
+
+concurrency:
+  group: bbc-collection
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Collect BBC RSS and validate JSON
+        id: collect
+        run: |
+          mkdir -p output
+          python collect_news.py > output/bbc_news.json
+          python - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+
+          data = json.loads(Path('output/bbc_news.json').read_text(encoding='utf-8'))
+          count = len(data['articles'])
+          if count == 0:
+              raise SystemExit(f"No BBC articles found for {data['date']} (KST)")
+          print(f"Collected {count} BBC articles for {data['date']} (KST)")
+          with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as output:
+              print(f"date={data['date']}", file=output)
+          PY
+
+      - name: Save news JSON
+        uses: actions/upload-artifact@v4
+        with:
+          name: bbc-news-${{ steps.collect.outputs.date }}
+          path: output/bbc_news.json
+          if-no-files-found: error
+          retention-days: 7

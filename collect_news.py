@@ -1,8 +1,11 @@
-"""Collect the previous day's BBC RSS articles using Korea Standard Time."""
+"""Collect the previous day's BBC and Yonhap RSS articles using Korea Standard Time."""
 
 import json
+import sys
+from collections import Counter
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
+from urllib.parse import urlsplit
 from urllib.request import Request, urlopen
 from xml.etree import ElementTree
 
@@ -11,10 +14,22 @@ KST = timezone(timedelta(hours=9))
 BBC_FEED = "https://feeds.bbci.co.uk/news/rss.xml"
 
 
-def parse_articles(feed_xml, target_date):
+YONHAP_FEEDS = (
+    "news", "politics", "international", "economy", "culture", "industry", "society",
+)
+FEEDS = [("BBC", BBC_FEED)] + [
+    ("연합뉴스", f"https://www.yna.co.kr/rss/{section}.xml")
+    for section in YONHAP_FEEDS
+]
+
+
+def parse_articles(feed_xml, target_date, source="BBC"):
     articles = []
     seen_urls = set()
-    for item in ElementTree.fromstring(feed_xml).findall("./channel/item"):
+    channel = ElementTree.fromstring(feed_xml).find("channel")
+    if channel is None:
+        raise ValueError("RSS channel not found")
+    for item in channel.findall("item"):
         title = (item.findtext("title") or "").strip()
         url = (item.findtext("link") or "").strip()
         rss_date = (item.findtext("pubDate") or "").strip()
@@ -35,7 +50,7 @@ def parse_articles(feed_xml, target_date):
         articles.append({
             "title": title,
             "url": url,
-            "source": "BBC",
+            "source": source,
             "published_at": published_kst.isoformat(),
         })
     return articles
@@ -43,10 +58,25 @@ def parse_articles(feed_xml, target_date):
 
 def main():
     target_date = datetime.now(KST).date() - timedelta(days=1)
-    request = Request(BBC_FEED, headers={"User-Agent": "THE-DAILY-RSS/1.0"})
-    with urlopen(request, timeout=20) as response:
-        feed_xml = response.read()
-    articles = parse_articles(feed_xml, target_date)
+    articles_by_url = {}
+    for source, feed_url in FEEDS:
+        request = Request(feed_url, headers={"User-Agent": "THE-DAILY-RSS/1.0"})
+        try:
+            with urlopen(request, timeout=15) as response:
+                articles = parse_articles(response.read(), target_date, source)
+        except (OSError, ElementTree.ParseError, ValueError) as error:
+            print(f"Feed failed ({feed_url}): {error}", file=sys.stderr)
+            continue
+        print(f"{feed_url}: {len(articles)} matches for {target_date}", file=sys.stderr)
+        for article in articles:
+            url = urlsplit(article["url"])
+            if url.scheme in ("https", "http") and url.hostname:
+                articles_by_url.setdefault((url.hostname, url.path), article)
+
+    articles = sorted(articles_by_url.values(), key=lambda article: article["published_at"], reverse=True)
+    counts = Counter(article["source"] for article in articles)
+    for source in ("BBC", "연합뉴스"):
+        print(f"{source}: {counts[source]} unique articles", file=sys.stderr)
     print(json.dumps({"date": target_date.isoformat(), "articles": articles},
                      ensure_ascii=False, indent=2))
 

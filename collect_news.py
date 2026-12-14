@@ -11,15 +11,20 @@ from xml.etree import ElementTree
 
 
 KST = timezone(timedelta(hours=9))
-BBC_FEED = "https://feeds.bbci.co.uk/news/rss.xml"
-
-
-YONHAP_FEEDS = (
-    "news", "politics", "international", "economy", "culture", "industry", "society",
+BBC_BASE = "https://feeds.bbci.co.uk/news"
+BBC_SECTIONS = (
+    "politics", "world", "business", "entertainment_and_arts",
+    "science_and_environment", "technology", "education", "health",
 )
-FEEDS = [("BBC", BBC_FEED)] + [
-    ("연합뉴스", f"https://www.yna.co.kr/rss/{section}.xml")
-    for section in YONHAP_FEEDS
+YONHAP_SECTIONS = (
+    "news", "politics", "international", "economy", "market", "culture",
+    "entertainment", "industry", "society", "local", "health",
+)
+FEEDS = [("BBC", "news", f"{BBC_BASE}/rss.xml")]
+FEEDS += [("BBC", section, f"{BBC_BASE}/{section}/rss.xml") for section in BBC_SECTIONS]
+FEEDS += [
+    ("연합뉴스", section, f"https://www.yna.co.kr/rss/{section}.xml")
+    for section in YONHAP_SECTIONS
 ]
 
 
@@ -59,16 +64,15 @@ def parse_articles(feed_xml, target_date, source="BBC"):
 def main():
     target_date = datetime.now(KST).date() - timedelta(days=1)
     articles_by_url = {}
-    for source, feed_url in FEEDS:
+    for source, feed_section, feed_url in FEEDS:
         request = Request(feed_url, headers={"User-Agent": "THE-DAILY-RSS/1.0"})
         try:
-            with urlopen(request, timeout=15) as response:
+            with urlopen(request, timeout=10) as response:
                 articles = parse_articles(response.read(), target_date, source)
         except (OSError, ElementTree.ParseError, ValueError) as error:
             print(f"Feed failed ({feed_url}): {error}", file=sys.stderr)
             continue
         print(f"{feed_url}: {len(articles)} matches for {target_date}", file=sys.stderr)
-        feed_section = feed_url.rsplit("/", 1)[-1].removesuffix(".xml")
         for article in articles:
             url = urlsplit(article["url"])
             if url.scheme in ("https", "http") and url.hostname:

@@ -11,6 +11,13 @@ from pathlib import Path
 
 TITLE_SIMILARITY = 0.90
 UPDATE_SUFFIX = re.compile(r"\s*\((?:종합\d*보?|속보|\d+보)\)\s*$")
+YONHAP_SECTION_CATEGORIES = {
+    "politics": "정치",
+    "international": "국제",
+    "economy": "경제",
+    "culture": "문화",
+    "society": "사회",
+}
 CATEGORY_PATTERNS = {
     "정치": r"국회|대통령|여당|야당|국민의힘|더불어민주당|정당|선거|\b(parliament|election|senate)\b",
     "국제": r"외교|정상회담|유엔|나토|우크라이나|가자지구|\b(nato|ukraine|gaza|diplomacy)\b",
@@ -38,6 +45,7 @@ def preprocess(data):
     articles = []
     duplicates = []
     previous_titles = {}
+    title_only_unclassified = 0
     counts = Counter(dict.fromkeys((*CATEGORY_PATTERNS, "미분류"), 0))
     for raw in data["articles"]:
         title = " ".join(raw["title"].split())
@@ -49,11 +57,23 @@ def preprocess(data):
                 duplicates.append({"url": raw["url"], "kept_url": kept_url, "similarity": round(similarity, 3)})
                 break
         else:
-            category = title_category(normalized)
+            title_hint = title_category(normalized)
+            title_only_unclassified += title_hint == "미분류"
+            feed_categories = {
+                YONHAP_SECTION_CATEGORIES[section]
+                for section in raw.get("feed_sections", [])
+                if raw["source"] == "연합뉴스" and section in YONHAP_SECTION_CATEGORIES
+            }
+            if len(feed_categories) == 1:
+                category = next(iter(feed_categories))
+            elif not feed_categories or title_hint in feed_categories:
+                category = title_hint
+            else:
+                category = "미분류"
             articles.append({**raw, "title": title, "category": category})
             source_titles.append((normalized, raw["url"]))
             counts[category] += 1
-    return {"date": data["date"], "articles": articles, "category_counts": dict(counts), "duplicates": duplicates}
+    return {"date": data["date"], "articles": articles, "category_counts": dict(counts), "duplicates": duplicates, "title_only_unclassified": title_only_unclassified}
 
 
 def main():
@@ -65,6 +85,7 @@ def main():
     result = preprocess(data)
     args.output.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Input: {len(data['articles'])}, kept: {len(result['articles'])}, duplicates: {len(result['duplicates'])}")
+    print(f"Title-only unclassified: {result['title_only_unclassified']}")
     for category, count in result["category_counts"].items():
         print(f"{category}: {count}")
 

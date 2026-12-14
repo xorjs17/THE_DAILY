@@ -3,7 +3,7 @@ name: THE DAILY News Collection
 on:
   workflow_dispatch:
   schedule:
-    - cron: '17 22 * * *' # 07:17 KST
+    - cron: '0 20 * * *' # 05:00 KST
 
 permissions:
   contents: read
@@ -44,10 +44,15 @@ jobs:
               print(f"date={data['date']}", file=output)
           PY
 
+      - name: Preprocess titles and assign categories
+        run: python preprocess_news.py output/collected_news.json output/preprocessed_news.json
+
       - name: Save news JSON
         uses: actions/upload-artifact@v4
         with:
           name: collected-news-${{ steps.collect.outputs.date }}
-          path: output/collected_news.json
+          path: |
+            output/collected_news.json
+            output/preprocessed_news.json
           if-no-files-found: error
           retention-days: 7

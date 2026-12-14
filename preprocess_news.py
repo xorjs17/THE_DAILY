@@ -11,12 +11,17 @@ from pathlib import Path
 
 TITLE_SIMILARITY = 0.90
 UPDATE_SUFFIX = re.compile(r"\s*\((?:종합\d*보?|속보|\d+보)\)\s*$")
-YONHAP_SECTION_CATEGORIES = {
-    "politics": "정치",
-    "international": "국제",
-    "economy": "경제",
-    "culture": "문화",
-    "society": "사회",
+FEED_CATEGORIES = {
+    "BBC": {
+        "politics": "정치", "world": "국제", "business": "경제",
+        "entertainment_and_arts": "문화", "science_and_environment": "과학기술",
+        "technology": "과학기술", "education": "사회", "health": "사회",
+    },
+    "연합뉴스": {
+        "politics": "정치", "international": "국제", "economy": "경제",
+        "market": "경제", "culture": "문화", "entertainment": "문화",
+        "society": "사회", "local": "사회", "health": "사회",
+    },
 }
 CATEGORY_PATTERNS = {
     "정치": r"국회|대통령|여당|야당|국민의힘|더불어민주당|정당|선거|\b(parliament|election|senate)\b",
@@ -59,11 +64,14 @@ def preprocess(data):
         else:
             title_hint = title_category(normalized)
             title_only_unclassified += title_hint == "미분류"
+            section_categories = FEED_CATEGORIES.get(raw["source"], {})
             feed_categories = {
-                YONHAP_SECTION_CATEGORIES[section]
+                section_categories[section]
                 for section in raw.get("feed_sections", [])
-                if raw["source"] == "연합뉴스" and section in YONHAP_SECTION_CATEGORIES
+                if section in section_categories
             }
+            if raw["source"] == "BBC" and len(feed_categories) > 1:
+                feed_categories.discard("국제")
             if len(feed_categories) == 1:
                 category = next(iter(feed_categories))
             elif not feed_categories or title_hint in feed_categories:
@@ -88,6 +96,9 @@ def main():
     print(f"Title-only unclassified: {result['title_only_unclassified']}")
     for category, count in result["category_counts"].items():
         print(f"{category}: {count}")
+    missing = [category for category in CATEGORY_PATTERNS if result["category_counts"][category] == 0]
+    if missing:
+        print("No candidates: " + ", ".join(missing))
 
 
 if __name__ == "__main__":

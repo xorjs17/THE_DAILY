@@ -1,4 +1,4 @@
-name: THE DAILY BBC Collection
+name: THE DAILY News Collection
 
 on:
   workflow_dispatch:
@@ -25,21 +25,21 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Collect BBC RSS and validate JSON
+      - name: Collect BBC and Yonhap RSS and validate JSON
         id: collect
         run: |
           mkdir -p output
-          python collect_news.py > output/bbc_news.json
+          python collect_news.py > output/collected_news.json
           python - <<'PY'
           import json
           import os
           from pathlib import Path
 
-          data = json.loads(Path('output/bbc_news.json').read_text(encoding='utf-8'))
+          data = json.loads(Path('output/collected_news.json').read_text(encoding='utf-8'))
           count = len(data['articles'])
           if count == 0:
-              raise SystemExit(f"No BBC articles found for {data['date']} (KST)")
-          print(f"Collected {count} BBC articles for {data['date']} (KST)")
+              raise SystemExit(f"No articles found for {data['date']} (KST)")
+          print(f"Collected {count} articles for {data['date']} (KST)")
           with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as output:
               print(f"date={data['date']}", file=output)
           PY
@@ -47,7 +47,7 @@ jobs:
       - name: Save news JSON
         uses: actions/upload-artifact@v4
         with:
-          name: bbc-news-${{ steps.collect.outputs.date }}
-          path: output/bbc_news.json
+          name: collected-news-${{ steps.collect.outputs.date }}
+          path: output/collected_news.json
           if-no-files-found: error
           retention-days: 7

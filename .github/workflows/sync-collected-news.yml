@@ -1,0 +1,71 @@
+name: Sync collected news to the site
+on:
+  workflow_run:
+    workflows: [THE DAILY News Collection]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: Successful collection run ID
+        required: true
+permissions: {}
+concurrency:
+  group: publish-news-data
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    permissions:
+      actions: read
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: ${{ github.event.workflow_run.id || inputs.run_id }}
+          pattern: collected-news-*
+          merge-multiple: true
+          path: ${{ runner.temp }}/news-input
+      - name: Publish article metadata
+        run: |
+          set -euo pipefail
+          if git ls-remote --exit-code --heads origin news-data; then
+            git fetch origin news-data
+            git switch --detach FETCH_HEAD
+          else
+            result=$?
+            if [ "$result" -ne 2 ]; then exit "$result"; fi
+            git switch --orphan news-data
+          fi
+          python3 - <<'PY'
+          import json
+          import os
+          from datetime import date
+          from pathlib import Path
+
+          source = Path(os.environ['RUNNER_TEMP']) / 'news-input/preprocessed_news.json'
+          data = json.loads(source.read_text(encoding='utf-8'))
+          issue = date.fromisoformat(data['date'])
+          target = Path('latest.json')
+          if target.exists():
+              previous = json.loads(target.read_text(encoding='utf-8'))
+              if issue < date.fromisoformat(previous['date']):
+                  raise SystemExit(0)
+          categories = {'정치', '국제', '경제', '문화', '과학기술', '사회'}
+          keys = ('title', 'source', 'url', 'category')
+          articles = [{key: article[key] for key in keys} for article in data['articles']
+                      if article.get('category') in categories
+                      and all(isinstance(article.get(key), str) and article[key].strip() for key in keys)]
+          if not articles:
+              raise ValueError('No classified articles to publish')
+          target.write_text(json.dumps({'date': issue.isoformat(), 'articles': articles},
+                                       ensure_ascii=False, indent=2) + chr(10), encoding='utf-8')
+          PY
+          git add latest.json
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m 'Update preprocessed news'
+          git push origin HEAD:refs/heads/news-data

@@ -1,185 +1,1097 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "articles": [
     {
-      "title": "'여소야대' 백악관, 비공식 대야 협상채널 마련…효과는 글쎄",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224175600071",
+      "title": "Why are tensions high between the US and Cuba right now?",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
       "category": "국제"
     },
     {
-      "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-      "category": "과학기술"
-    },
-    {
-      "title": "뉴욕증시, 미-중 무역휴전 연장에 상승 출발",
+      "title": "목포서 제설차 넘어져…40대 2명 경상",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224176000009",
-      "category": "경제"
-    },
-    {
-      "title": "US and China agree to extend trade truce by six months",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "category": "경제"
-    },
-    {
-      "title": "Nasa shares image of 'Christmas Tree' star cluster",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
-      "category": "과학기술"
-    },
-    {
-      "title": "Giant airship company goes into administration",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
-      "category": "경제"
-    },
-    {
-      "title": "충남 북부 3개 시 초미세먼지주의보 발령",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224174700527",
+      "url": "https://www.yna.co.kr/view/AKR20261225065300054",
       "category": "사회"
     },
     {
-      "title": "제주 남쪽 먼바다에 25일 0시 풍랑주의보",
+      "title": "트럼프 \"모두에게 메리 크리스마스…미국에 놀라운 해 될 것\"",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224173800527",
+      "url": "https://www.yna.co.kr/view/AKR20261225065200071",
+      "category": "국제"
+    },
+    {
+      "title": "경북 앞바다에 26일 0시 30분 풍랑경보",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225065000527",
       "category": "사회"
     },
     {
-      "title": "러시아 외교관 \"북한은 진정한 전략적 동반자…보답할 것\"",
+      "title": "정읍 가구 포장공장서 불…담배꽁초 취급 부주의 원인 추정",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224173900108",
+      "url": "https://www.yna.co.kr/view/AKR20261225064900055",
+      "category": "사회"
+    },
+    {
+      "title": "핀란드 \"영공서 격추한 비행체, 폭발물 탑재 러 미사일인 듯\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225064600098",
       "category": "국제"
     },
     {
-      "title": "Peru landslide death toll jumps as rescue efforts continue",
+      "title": "경북 울릉도·독도에 대설경보",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225064700527",
+      "category": "사회"
+    },
+    {
+      "title": "China warns of global economic chaos over US chip law",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "category": "과학기술"
+    },
+    {
+      "title": "이스라엘군, 성탄 전야 가자지구 공습…\"무기 제조시설 파괴\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225064500099",
       "category": "국제"
     },
     {
-      "title": "친한계, '배현진 승소'에 張사퇴 공세…張 \"징계절차 하자없다\"(종합)",
+      "title": "중국, 역외송금 규정 완화 방침…해외 진출 기업 지원",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224130751001",
+      "url": "https://www.yna.co.kr/view/AKR20261225064400089",
+      "category": "국제"
+    },
+    {
+      "title": "성탄절 광주 빌라·아파트서 화재…인명피해 없어",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225064300054",
+      "category": "사회"
+    },
+    {
+      "title": "내년부터 군부대 경비에 민간 투입…육군 학교기관 2곳 시범사업",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225064100504",
       "category": "정치"
     },
     {
-      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-      "category": "과학기술"
-    },
-    {
-      "title": "[부고] 임형욱(교촌에프앤비 커뮤니케이션본부장)씨 장모상",
+      "title": "세종 북부에 대설주의보…세종 남부·북부 한파주의보 유지",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224173200030",
+      "url": "https://www.yna.co.kr/view/AKR20261225064000527",
       "category": "사회"
     },
     {
-      "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+      "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
       "category": "국제"
     },
     {
-      "title": "불안한 성탄 휴전…러·우크라, 서로 합의 위반 주장(종합)",
+      "title": "성탄 휴전 중에도…푸틴, 내년 28만6천명 징집령 서명",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224162451109",
+      "url": "https://www.yna.co.kr/view/AKR20261225063300109",
       "category": "국제"
     },
     {
-      "title": "[프로배구 중간순위] 24일",
+      "title": "교황 \"우크라·가자·수단 아이들의 어둠, 아기예수가 밝혀\"(종합)",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261203196268007",
+      "url": "https://www.yna.co.kr/view/AKR20261225057051109",
+      "category": "국제"
+    },
+    {
+      "title": "中, 美반도체법에 \"단호히 반격\" 거듭 경고(종합2보)",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225049352089",
+      "category": "국제"
+    },
+    {
+      "title": "강풍 몰아친 제주 항공편 126편 결항…지붕 날아가고 차량 파손(종합)",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225049051056",
       "category": "사회"
     },
     {
-      "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
-      "category": "국제"
-    },
-    {
-      "title": "[프로배구 전적] 24일",
+      "title": "군산·고창·부안·임실 등 전북 4곳 대설주의보",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261223179851007",
+      "url": "https://www.yna.co.kr/view/AKR20261225063100527",
       "category": "사회"
     },
     {
-      "title": "Medal thieves are scum of the earth, MP Carns says",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c63rrxpgqpnro?at_medium=RSS&at_campaign=rss",
+      "title": "키스하고 질투하고 코딩하고…오픈AI 에이전트들 기이한 결혼식",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225063000009",
+      "category": "국제"
+    },
+    {
+      "title": "트럼프 보고 있나…독일 소도시 호수, 온타리오로 개명",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225062900098",
+      "category": "국제"
+    },
+    {
+      "title": "거제 조선업체서 40대 근로자 추락해 숨져…작업 중단",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225062700052",
+      "category": "사회"
+    },
+    {
+      "title": "전북 정읍·순창 등 3곳 대설주의보…재난안전대책본부 가동",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225062600055",
+      "category": "사회"
+    },
+    {
+      "title": "[날씨] 토요일 아침 최저 -16도…강바람에 체감온도 더 낮아져",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225062400004",
+      "category": "사회"
+    },
+    {
+      "title": "'성탄절 참변' 3남매 임시분향소…영정대신 남매웃는 사진놓여",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225062200054",
+      "category": "사회"
+    },
+    {
+      "title": "충북 청주·충주서 구제역 추가 확인…양성 151두 확인",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225061500030",
+      "category": "사회"
+    },
+    {
+      "title": "제주시 중산간에 강풍경보…제주도 산지에 대설주의보 유지",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225062100527",
+      "category": "사회"
+    },
+    {
+      "title": "송파구 빌라화재로 7명 부상·이재민 발생…2시간만 완진(종합3보)",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225050453004",
+      "category": "사회"
+    },
+    {
+      "title": "전문가 4명 중 3명 \"고교 내신, 절대평가 단일체제로 전환\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225046300530",
+      "category": "사회"
+    },
+    {
+      "title": "경북 앞바다에 풍랑주의보…동해남부먼바다에 풍랑경보 유지",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225061100527",
+      "category": "사회"
+    },
+    {
+      "title": "러·우크라 이틀째 불안한 성탄 휴전…푸틴 '휴전 확대' 선그어",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225057900109",
+      "category": "국제"
+    },
+    {
+      "title": "[부고] 황정기(대구신문 편집부 부장)씨 모친상",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225059200053",
+      "category": "사회"
+    },
+    {
+      "title": "교황, 성탄 미사서 AI 위험성 또 경고…전쟁도 비판",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225057000109",
+      "category": "국제"
+    },
+    {
+      "title": "동해남부먼바다에 풍랑경보",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225057500527",
+      "category": "사회"
+    },
+    {
+      "title": "경희대 국제캠, '대법원장 탄핵 규탄' 학생 총회 28일 개최",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225055800061",
+      "category": "사회"
+    },
+    {
+      "title": "전북 정읍·김제에 대설주의보…순창에 대설주의보 유지",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225055700527",
+      "category": "사회"
+    },
+    {
+      "title": "전남광주시, 진도 해양 사고·한파 대응 총력",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225055400054",
+      "category": "사회"
+    },
+    {
+      "title": "李대통령, 성탄 미사·예배 참석…靑 \"국민 평안·화합 기원\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225054300001",
       "category": "정치"
     },
     {
-      "title": "장수 도로 건너던 80대, 승용차에 치여 심정지",
+      "title": "송파구 빌라 화재로 7명 부상…이재민 숙소 마련(종합2보)",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224172400055",
+      "url": "https://www.yna.co.kr/view/AKR20261225050452004",
       "category": "사회"
     },
     {
-      "title": "Watch: 'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
+      "title": "벨기에 군 정보기관, 방산업체들에 \"드론·방화 공격 임박\" 경고",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225053800098",
       "category": "국제"
     },
     {
-      "title": "부하 직원 추행 의혹 세종 경찰관 대기발령",
+      "title": "中 관영매체, 美반도체법에 \"中 기술혁신의 디딤돌 될 것\"(종합)",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224171900063",
+      "url": "https://www.yna.co.kr/view/AKR20261225049351089",
+      "category": "국제"
+    },
+    {
+      "title": "오세훈 서울시장, 송파 화재에 '긴급구호·주거안정 만전' 당부",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225053500004",
       "category": "사회"
     },
     {
-      "title": "Flu cases in hospital ease ahead of Christmas but numbers remain high",
+      "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c6lyy0lzdee0o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss",
+      "category": "과학기술"
+    },
+    {
+      "title": "부산서 강풍에 계류줄 끊어진 선박 5∼6척 표류…해경 긴급조치",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225053000051",
       "category": "사회"
     },
     {
-      "title": "[인사] 우리금융그룹",
+      "title": "전북 순창에 대설주의보",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224172000002",
+      "url": "https://www.yna.co.kr/view/AKR20261225052200527",
+      "category": "사회"
+    },
+    {
+      "title": "남해 먼바다에 풍랑경보",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225052100527",
+      "category": "사회"
+    },
+    {
+      "title": "제주 서부 앞바다·제주 북부 앞바다에 풍랑경보",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225052000527",
+      "category": "사회"
+    },
+    {
+      "title": "[속보] 송파 빌라 화재 부상자 7명으로 늘어",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225052300004",
+      "category": "사회"
+    },
+    {
+      "title": "남해 동부 먼바다에 풍랑경보",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225051800527",
+      "category": "사회"
+    },
+    {
+      "title": "성탄절 해운대서 택시 사고…일가족·외국인 등 8명 부상(종합)",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225048651051",
+      "category": "사회"
+    },
+    {
+      "title": "오세훈, 성탄절 한파에 서울역 노숙인·건설현장 안전점검",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225051400004",
+      "category": "사회"
+    },
+    {
+      "title": "송파구 빌라화재로 2명 연기흡입·20여명 옥상 대피(종합)",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225050451004",
+      "category": "사회"
+    },
+    {
+      "title": "'성탄절 참변' 장흥 주택화재로 어린이 세 남매 사망(종합2보)",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225046451054",
+      "category": "사회"
+    },
+    {
+      "title": "한준호 행안장관, 송파구 다세대주택 화재에 \"인명구조 총력\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225051000530",
+      "category": "사회"
+    },
+    {
+      "title": "[속보] 송파 빌라 화재로 2명 병원 이송…주민 20여명 옥상 대피",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225050700004",
+      "category": "사회"
+    },
+    {
+      "title": "日, 17개 성장전략 사업에 5년간 민관 160조엔 투자 계획 확정(종합)",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225044551073",
+      "category": "국제"
+    },
+    {
+      "title": "How the West's new animal arrivals are settling in",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm0qjx3ylj4eo?at_medium=RSS&at_campaign=rss",
+      "category": "과학기술"
+    },
+    {
+      "title": "우크라 공격에 파손된 크림대교서 차량 통행 일부 재개",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225050200109",
+      "category": "국제"
+    },
+    {
+      "title": "서울 송파구 삼전동 빌라서 불…검은 연기 솟구쳐",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225050400004",
+      "category": "사회"
+    },
+    {
+      "title": "제주에 또 강풍 '부러지고 떨어지고'…항공편 무더기 결항",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225049000056",
+      "category": "사회"
+    },
+    {
+      "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss",
       "category": "경제"
     },
     {
-      "title": "교통대·건국대글로컬캠퍼스도 대법원장 탄핵소추 학생총회",
+      "title": "[속보] 송파구 다세대주택서 불…\"다량 연기 발생\"",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224171600064",
+      "url": "https://www.yna.co.kr/view/AKR20261225050300004",
       "category": "사회"
     },
     {
-      "title": "네덜란드, 메타에 스마트안경 판매 중지 명령…\"사생활 침해\"",
+      "title": "온몸이 흰 중국 희귀 판다, 야생서 9살까지 생존…\"놀라운 일\"",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224171400098",
+      "url": "https://www.yna.co.kr/view/AKR20261225049400009",
       "category": "국제"
     },
     {
-      "title": "[월드&포토] 최악은 지났다?…조심스러운 희망에 들뜬 베들레헴 성탄 전야",
+      "title": "[북한단신] 직맹·여맹 예술선전대, 헌법절 기념 공연",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224171200079",
-      "category": "국제"
-    },
-    {
-      "title": "Christmas supermoon shines in festive skies",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cm5yy5k5ld4do?at_medium=RSS&at_campaign=rss",
-      "category": "과학기술"
-    },
-    {
-      "title": "與이개호, 모교 향해 \"曺따위 지키기는 전남대 학생답지 못해\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224171100001",
-      "category": "정치"
-    },
-    {
-      "title": "'I feel like an alien' says Zoella as she returns to YouTube",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cmvgg59z9x9wo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.yna.co.kr/view/AKR20261225049900504",
       "category": "문화"
+    },
+    {
+      "title": "부산 해운대서 택시 사고…탑승자·보행자 등 8명 부상",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225048600051",
+      "category": "사회"
+    },
+    {
+      "title": "전남광주 서남 정치권 \"수협중앙회, 목포로 이전해야\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225048400054",
+      "category": "사회"
+    },
+    {
+      "title": "제주 남쪽 먼바다 등 4곳 풍랑경보",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225049200527",
+      "category": "사회"
+    },
+    {
+      "title": "울산 서부·울산 동부에 강풍주의보",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225049100527",
+      "category": "사회"
+    },
+    {
+      "title": "\"성탄절 큰 선물\"…비번 경찰관, 버스 기사 심폐소생술로 살려",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225048000053",
+      "category": "사회"
+    },
+    {
+      "title": "진도 해역서 대형화물선 2척 충돌…벙커C유 해상 누출(종합2보)",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225047900054",
+      "category": "사회"
+    },
+    {
+      "title": "Christmas shows 'our fears can be met with hope beyond measure'",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqn447klkwgdo?at_medium=RSS&at_campaign=rss",
+      "category": "경제"
+    },
+    {
+      "title": "Ex-HGV driver makes support hub for couriers 'who keep Christmas moving'",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cjqll31npxkvo?at_medium=RSS&at_campaign=rss",
+      "category": "사회"
+    },
+    {
+      "title": "'AI해킹 대란' 호주, 연휴기간 정부 온라인서비스 중단",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225047100084",
+      "category": "국제"
+    },
+    {
+      "title": "\"마을서 아이 웃음소리 나던 유일한 집\"…3남매 잃은 성탄절",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225046400054",
+      "category": "사회"
+    },
+    {
+      "title": "제주도 산지에 대설주의보·강풍경보",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225047400527",
+      "category": "사회"
+    },
+    {
+      "title": "인천 소래철교 해상 추락 실종자, 열흘 만에 숨진 채 발견",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225047000065",
+      "category": "사회"
+    },
+    {
+      "title": "성탄절에 고독사…영등포구 고시원서 60대 남성 숨진채 발견",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225045500004",
+      "category": "사회"
+    },
+    {
+      "title": "장흥 주택 화재 일가족, 지자체 지원받던 장애인 가정",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225044200054",
+      "category": "사회"
+    },
+    {
+      "title": "인천 백령도·대청도에 강풍경보…서해 등 3곳 풍랑경보 유지",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225045300527",
+      "category": "사회"
+    },
+    {
+      "title": "울산 앞바다에 풍랑주의보",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225045200527",
+      "category": "사회"
+    },
+    {
+      "title": "美재무부 올해 대북제재 19건 '반토막'…기관보다 IT노동자 겨냥",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225044400504",
+      "category": "사회"
+    },
+    {
+      "title": "[외환] 원/달러 환율 1,334.1원 보합(15:30 기준가)",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225043000002",
+      "category": "경제"
+    },
+    {
+      "title": "'도보 투쟁 2일차' 장동혁 \"반드시 탄핵 기각될 수 있게 싸워야\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225040700001",
+      "category": "정치"
+    },
+    {
+      "title": "[쇼츠] 진도 해상서 화물선끼리 충돌해 벙커C유 누출",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225043300704",
+      "category": "사회"
+    },
+    {
+      "title": "\"소외된 이웃에 위로와 희망을\"…전국서 성탄 미사·예배(종합)",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261224139751005",
+      "category": "문화"
+    },
+    {
+      "title": "Why does Christmas dinner make you sleepy?",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/videos/c699e299y9vjo?at_medium=RSS&at_campaign=rss",
+      "category": "사회"
+    },
+    {
+      "title": "[영상] 진도서 선박 충돌해 벙커C유 누출…\"대규모 해양오염 없을듯\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225041700704",
+      "category": "사회"
+    },
+    {
+      "title": "\"中 DUV 장비 선두업체, 부품 부족에 올해 제조량 목표치 미달\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225040900089",
+      "category": "국제"
+    },
+    {
+      "title": "범죄영화 포스터로 야당 정치인 비방한 前경호본부장…\"해임 적법\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225037800004",
+      "category": "사회"
+    },
+    {
+      "title": "오래된 목조주택서 삽시간에 번진 불…탈출 못 한 3남매",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225034152054",
+      "category": "사회"
+    },
+    {
+      "title": "제주 동부 앞바다에 풍랑경보…제주 남부 앞바다에 풍랑주의보",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225041200527",
+      "category": "사회"
+    },
+    {
+      "title": "전남 서해 먼바다 등 3곳 풍랑경보",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225041100527",
+      "category": "사회"
+    },
+    {
+      "title": "인천 서해에 풍랑경보…영종 등 4곳 강풍주의보 유지",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225041000527",
+      "category": "사회"
+    },
+    {
+      "title": "단속 사각지대?…배달앱서 수산물 허위표시 업소 등 4곳 적발",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225039300063",
+      "category": "사회"
+    },
+    {
+      "title": "세계의 날씨(12월25일)",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225039400009",
+      "category": "국제"
+    },
+    {
+      "title": "중고생들, 교복 입고 '조희대 탄핵반대' 행진…27일 국회앞 집결",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225039100530",
+      "category": "사회"
+    },
+    {
+      "title": "오메가사피엔, 군 복무 중 첫 포크 미니앨범 '기타와 나' 발표",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225038500005",
+      "category": "문화"
+    },
+    {
+      "title": "뉴욕 맨해튼 대저택 1천800여억원에 팔려…단독주택 역대 최고가",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225038400009",
+      "category": "국제"
+    },
+    {
+      "title": "'놀면 뭐하니?', 8년 연속 기부…올해 수익금 3억8천만원 전달",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225038300005",
+      "category": "문화"
+    },
+    {
+      "title": "시루케이크 긴줄·대형트리 구경 즐거운 성탄…해변·스키장도 북적",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225037000063",
+      "category": "사회"
+    },
+    {
+      "title": "국가안보실, 연말연시 사이버공격 대비 강화…\"조기 탐지·차단\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225037500001",
+      "category": "정치"
+    },
+    {
+      "title": "[속보] 관세청 \"여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225038000002",
+      "category": "경제"
+    },
+    {
+      "title": "'성탄절 비극' 장흥서 주택 화재로 남매 어린이 3명 숨져(종합)",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225034151054",
+      "category": "사회"
+    },
+    {
+      "title": "서울 올겨울 첫 한파주의보 '비상'…구청사 24곳 대피소로 개방",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225037200004",
+      "category": "사회"
+    },
+    {
+      "title": "李대통령 \"잘 키우면 열 끌로드 안부럽다\"…'모두의AI' 독려",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225036800001",
+      "category": "정치"
+    },
+    {
+      "title": "\"日혼다, 닛산에 출자 협의…장래 경영 통합 가능성도 논의\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225036900073",
+      "category": "국제"
+    },
+    {
+      "title": "\"우리 뜻과 같다\"…'사면초가' 與, 대학생과 대화 성사에 기대감",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225033700001",
+      "category": "정치"
+    },
+    {
+      "title": "\"재워줄게\" 미성년자 꾀어 성관계한 20대 검거",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225036200064",
+      "category": "사회"
+    },
+    {
+      "title": "서해남부 북쪽 바깥 먼바다에전남 서해 먼바다에 풍랑경보",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225036700527",
+      "category": "사회"
+    },
+    {
+      "title": "서귀포시 서부 등 제주 3곳 강풍경보",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225036600527",
+      "category": "사회"
+    },
+    {
+      "title": "동해남부 먼바다 등 4곳 풍랑주의보",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225036400527",
+      "category": "사회"
+    },
+    {
+      "title": "성탄절 전날 목에 음식 걸린 두 살배기, 119 영상통화로 구조",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225035500054",
+      "category": "사회"
+    },
+    {
+      "title": "뒤숭숭한 쿠바…마을 곳곳 로켓 발사대에 폭발음까지",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225035600009",
+      "category": "국제"
+    },
+    {
+      "title": "진도 해상사고, 대규모 해양오염 없을듯…\"유막 형태로 퍼져\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225008653054",
+      "category": "사회"
+    },
+    {
+      "title": "[인사] 경기 고양시",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225034300060",
+      "category": "사회"
+    },
+    {
+      "title": "성탄절 장흥 주택서 불…초등생 3명 심정지 이송",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225034100054",
+      "category": "사회"
+    },
+    {
+      "title": "방글라데시, 중국산 전투기 J-10 20대 도입 계약",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225033200084",
+      "category": "국제"
+    },
+    {
+      "title": "임웅순, 日모테기와 통화…\"내달 셔틀외교 성공개최 협력\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225032100504",
+      "category": "정치"
+    },
+    {
+      "title": "한파 위기경보 '관심→주의' 격상…\"장시간 야외활동 자제\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225031000530",
+      "category": "사회"
+    },
+    {
+      "title": "\"미중 무역휴전 연장, 협상 결렬될 뻔…中 '장기 갱신' 요구\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225031900089",
+      "category": "국제"
+    },
+    {
+      "title": "단돈 2만원에 즐기는 70인조 오케스트라…\"클래식 문턱 낮췄죠\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225030400005",
+      "category": "문화"
+    },
+    {
+      "title": "구순 넘어도 산타는 반갑다…칠곡 주간보호센터서 따뜻한 성탄절",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225031800053",
+      "category": "사회"
+    },
+    {
+      "title": "美日, 5년간 주일미군 분담금 1조6천600억엔 합의…57% 증가",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225029800073",
+      "category": "국제"
+    },
+    {
+      "title": "코르티스 데뷔 앨범 9억 스트리밍…'레드레드' MV는 1억뷰(종합)",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225026251005",
+      "category": "문화"
+    },
+    {
+      "title": "태안 침몰 해광호 실종자, 신안서 발견",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225030100054",
+      "category": "사회"
+    },
+    {
+      "title": "제주도산지 등 5곳 강풍주의보…제주 북부 앞바다에 풍랑주의보",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225030300527",
+      "category": "사회"
+    },
+    {
+      "title": "진도해역 대형운반선 충돌, 교차항행 중 '후미추돌'로 발생",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225008652054",
+      "category": "사회"
+    },
+    {
+      "title": "술에 취해 베트남 유학생 폭행하고 입간판 훼손한 40대 검거",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225029700051",
+      "category": "사회"
+    },
+    {
+      "title": "美법무부, '블루 쓰나미' 휩쓴 텍사스에 유권자 명부 요청키로",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225029500075",
+      "category": "국제"
+    },
+    {
+      "title": "진도 해역 누출 벙커C유, 악천후에 방제 작업 난항",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225028800054",
+      "category": "사회"
+    },
+    {
+      "title": "[신간] 저널리즘의 의의를 묻다…'당신의 확신은 안녕한가'",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225021400005",
+      "category": "문화"
+    },
+    {
+      "title": "與, 성탄절에 \"권한엔 큰 책임\"…국힘은 \"헌정질서 돌아보게 돼\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225028100001",
+      "category": "정치"
+    },
+    {
+      "title": "대전 동부 3개 구 초미세먼지주의보 해제",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225028900527",
+      "category": "사회"
+    },
+    {
+      "title": "국내 대학·기업 공격한 '클롭' 랜섬웨어 우크라인 조직원 송환(종합)",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225011451004",
+      "category": "사회"
+    },
+    {
+      "title": "中 성탄전야 교회 주변에 경찰…각지에서 트리·장식 철거도",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225025500089",
+      "category": "국제"
+    },
+    {
+      "title": "세종 초미세먼지주의보 해제",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225028500527",
+      "category": "사회"
+    },
+    {
+      "title": "에곤 실레부터 호크니까지…72명의 자화상으로 만나는 '나'",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225028200005",
+      "category": "문화"
+    },
+    {
+      "title": "국회 조희대 탄핵소추단 \"헌재에 주 2∼3회 집중심리 요청 방침\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225026000001",
+      "category": "정치"
+    },
+    {
+      "title": "서울시, 올해 장애학생 등 5천902명에 박물관·미술관 관람 지원",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225023800004",
+      "category": "문화"
+    },
+    {
+      "title": "서울시복지재단, 고독사 위험 은둔·거부가구 지원지침서 발간",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225024100004",
+      "category": "사회"
+    },
+    {
+      "title": "이라크 내 친이란 근거지 차량 폭발…정부군 공습설 부인",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225020900009",
+      "category": "국제"
+    },
+    {
+      "title": "제주도산지 등 4곳 한파주의보…남해 먼바다에 풍랑주의보",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225028000527",
+      "category": "사회"
+    },
+    {
+      "title": "천안 등 충남 17곳 한파주의보",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225027900527",
+      "category": "사회"
+    },
+    {
+      "title": "전남 서해안 등 3곳 풍랑주의보",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225027800527",
+      "category": "사회"
+    },
+    {
+      "title": "전주 등 전북 14곳 한파주의보",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225027700527",
+      "category": "사회"
+    },
+    {
+      "title": "강화 등 인천 6곳 한파주의보…영종 등 4곳 강풍주의보 유지",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225027600527",
+      "category": "사회"
+    },
+    {
+      "title": "충북 영동에 한파경보…충주 등 11곳 한파주의보",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225027500527",
+      "category": "사회"
+    },
+    {
+      "title": "울산서부·울산동부에 한파주의보",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225027400527",
+      "category": "사회"
+    },
+    {
+      "title": "경북 봉화산지·안동동남부 한파경보…포항 등 28곳 한파주의보",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225026800527",
+      "category": "사회"
+    },
+    {
+      "title": "세종남부·세종북부에 한파주의보",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225027300527",
+      "category": "사회"
+    },
+    {
+      "title": "부산서부 등 3곳 한파주의보",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225027100527",
+      "category": "사회"
+    },
+    {
+      "title": "오늘 오후 9시 서울 전역에 한파주의보",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225027200527",
+      "category": "사회"
+    },
+    {
+      "title": "달성남부 등 대구 3곳 한파주의보",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225027000527",
+      "category": "사회"
+    },
+    {
+      "title": "대전에 한파주의보",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225026900527",
+      "category": "사회"
+    },
+    {
+      "title": "창원 등 경남 25곳 한파주의보",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225026700527",
+      "category": "사회"
+    },
+    {
+      "title": "코르티스 데뷔 앨범, 스포티파이서 9억 스트리밍 돌파",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225026200005",
+      "category": "문화"
+    },
+    {
+      "title": "남양주 덕릉터널서 시내버스 사고…19명 중경상(종합)",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225024451060",
+      "category": "사회"
+    },
+    {
+      "title": "트와이스 미사모, 내년 일본서 도쿄 돔 등 8회 투어",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225026100005",
+      "category": "문화"
+    },
+    {
+      "title": "튀르키예, 러 방공망 7년만에 처분 임박…美F-35 도입 속도전",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225019900009",
+      "category": "국제"
+    },
+    {
+      "title": "[동포의 창] 고려인 장애아동 찾아온 산타…성탄 나눔 행사",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225022100371",
+      "category": "사회"
+    },
+    {
+      "title": "트럼프 \"패트리엇 미사일, 나토 거쳐 우크라에 곧 지원\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225022200009",
+      "category": "국제"
+    },
+    {
+      "title": "경북도, 내년 저출생 예산 4천134억원…출산·혼인지원금 신설",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225024600053",
+      "category": "사회"
+    },
+    {
+      "title": "李대통령 \"국정 나침반 되는 국민께 성과로 보답하도록 최선\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225024000001",
+      "category": "정치"
+    },
+    {
+      "title": "남양주 덕릉터널서 버스 단독 사고…3명 중상",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225024400060",
+      "category": "사회"
+    },
+    {
+      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+      "category": "과학기술"
+    },
+    {
+      "title": "대구시, 내년 하수도 기반 시설 확충에 1천736억원 투입",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225023700053",
+      "category": "사회"
+    },
+    {
+      "title": "정부 보조금으로 지하 벙커서 대마재배 일당 징역 4~6년",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261224068600061",
+      "category": "사회"
+    },
+    {
+      "title": "캐럴·시즌송 인기 예전 같지 않네…음원 차트 진입곡 40% 뚝",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261224145700005",
+      "category": "문화"
+    },
+    {
+      "title": "명지대, '대법원장 탄핵 규탄' 학생총회 28∼29일 예고",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225020800004",
+      "category": "정치"
+    },
+    {
+      "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+      "category": "국제"
+    },
+    {
+      "title": "허리 치료 권유에 '발끈'…지인 살해하려 한 50대 실형",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225013000062",
+      "category": "사회"
+    },
+    {
+      "title": "밀양 마이스터고생, 혈액암 학우 어머니 위해 헌혈증 모아 기증",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261224124200052",
+      "category": "사회"
+    },
+    {
+      "title": "The Nairobi roundabout home to 50 churches",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss",
+      "category": "국제"
+    },
+    {
+      "title": "\"아마존 CEO, 직접 오픈AI 비판 영화 '아티피셜' 배급포기 지시\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225018100075",
+      "category": "문화"
+    },
+    {
+      "title": "베들레헴 거리 축제·가자지구 미사뒤 폭음…중동 포화속 성탄",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225017000009",
+      "category": "국제"
+    },
+    {
+      "title": "What it's like to work the Christmas shift - by those on the NHS front line",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o?at_medium=RSS&at_campaign=rss",
+      "category": "사회"
+    },
+    {
+      "title": "Why the world's seemingly unshakeable powers may be more fragile than they look",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss",
+      "category": "국제"
+    },
+    {
+      "title": "충북도, 축산농가 기후변화 대응 지원…9억여원 투입",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261224132200064",
+      "category": "사회"
+    },
+    {
+      "title": "포켓몬 카드 840장 4천만원어치 훔친 20대 2명 집행유예",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261224066300051",
+      "category": "사회"
+    },
+    {
+      "title": "울산시, 내년 농기계 임대료 기준액보다 15% 인하 추진",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261224116700057",
+      "category": "사회"
+    },
+    {
+      "title": "'통혁당 재건위' 연루 옥사 故박석주 유족에 22억 국가배상 판결",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261224168700004",
+      "category": "문화"
+    },
+    {
+      "title": "진도 동거차도 해상서 화물선끼리 충돌…벙커C유 유출(종합)",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225008651054",
+      "category": "사회"
     },
     {
       "title": "Australian mainland set for first white Christmas in 20 years",
@@ -188,3310 +1100,592 @@
       "category": "국제"
     },
     {
-      "title": "파키스탄 장례식장서 자살폭탄테러…최소 27명 사망",
+      "title": "[르포] '딸랑딸랑' 종소리에 멈춘 발걸음…성탄 자선냄비 데운 온기",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224171000084",
-      "category": "국제"
+      "url": "https://www.yna.co.kr/view/AKR20261225015200004",
+      "category": "문화"
     },
     {
-      "title": "Asking public to make their own way to hospital 'not something we take lightly'",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/ck3rrx41r9x9o?at_medium=RSS&at_campaign=rss",
+      "title": "밀양시, 청년 연령 18∼45세로 확대…정책 지원 대상 폭 넓혀",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261224106800052",
       "category": "사회"
     },
     {
-      "title": "Biggest supermoon of 2026 lights up night sky",
+      "title": "성탄절 인천서 교통사고 잇따라…신호위반 승용차에 탑차 전도",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225016700065",
+      "category": "사회"
+    },
+    {
+      "title": "DR Congo floods kill at least 115 in Kinshasa",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c57448wrem4po?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
       "category": "과학기술"
     },
     {
-      "title": "서울대병원 환자 개인정보 유출…카드결제 위탁업체 해킹",
+      "title": "'회생신청' 대저페리, 감사제보로 울릉군 운항결손금 받아",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224170700002",
+      "url": "https://www.yna.co.kr/view/AKR20261224115500053",
+      "category": "사회"
+    },
+    {
+      "title": "트럼프 \"칩통제법 세부사항 대통령에 달려\"…행정부 재량 시사",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225014900071",
+      "category": "국제"
+    },
+    {
+      "title": "원주서 음주운전 승용차가 중앙선 넘어 연쇄 충돌…4명 사상",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225013100062",
+      "category": "사회"
+    },
+    {
+      "title": "수도권2순환고속도로서 레미콘차 추돌한 트럭 운전자 숨져",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225011700065",
+      "category": "사회"
+    },
+    {
+      "title": "잇단 해킹에 달라진 기업들…사이버보험료 작년 연간 추월",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261224157700002",
       "category": "경제"
     },
     {
-      "title": "경찰, 올해 관세사 시험 수석 합격자 'AI 부정행위' 의혹 수사",
+      "title": "밤사이 전북 벼 건조장·공장서 불…인명피해 없어",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224170100004",
+      "url": "https://www.yna.co.kr/view/AKR20261225011600055",
       "category": "사회"
     },
     {
-      "title": "세종서 지인 흉기로 찌르고 도주한 30대…경찰 추적 중",
+      "title": "스쿨존 제한속도 지키면 면책?…등굣길 어린이 친 40대 유죄",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224167500063",
+      "url": "https://www.yna.co.kr/view/AKR20261225011500062",
       "category": "사회"
     },
     {
-      "title": "Final supermoon of 2026 lights up sky across Scotland",
+      "title": "내년 美증시 전망 '극과 극'…격차 금융위기 이후 두번째",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225013500072",
+      "category": "국제"
+    },
+    {
+      "title": "제주 흐린 가운데 2㎜ 안팎 비…중산간에 밤부터 눈",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225010100056",
+      "category": "사회"
+    },
+    {
+      "title": "퇴근 후 과학관 간 그날, '평생의 짝' 만났다",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261224084400017",
+      "category": "문화"
+    },
+    {
+      "title": "고양시, 학교체육 시설 개방 27개교로 확대",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261224123400060",
+      "category": "사회"
+    },
+    {
+      "title": "[베스트셀러] 하루키 '가호' 9주째 정상…올해 최장 1위 기록",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261224140000005",
+      "category": "문화"
+    },
+    {
+      "title": "두 차례 이별 딛고 공학도 된 스웨덴 입양 한인 \"친부모 찾아요\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261224136100371",
+      "category": "사회"
+    },
+    {
+      "title": "4대 금융지주 내년 조직개편 화두는…포용금융·AI 보안 강화",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261224174600002",
+      "category": "경제"
+    },
+    {
+      "title": "둔기로 부모 폭행하고 동생에 흉기 던진 40대 징역 1년",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261224153600055",
+      "category": "사회"
+    },
+    {
+      "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c3zxxrypp5j7o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
+      "category": "국제"
+    },
+    {
+      "title": "과연 쿠바 때릴까…레임덕 접어든 트럼프의 리스크 저울질(종합)",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225003951071",
+      "category": "국제"
+    },
+    {
+      "title": "美기업도 압박하는 트럼프…고임금 사무직 해외이전 억제 추진",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225009500071",
+      "category": "국제"
+    },
+    {
+      "title": "[샷!] 광화문에 사람들 줄 세운 거북이…'행운템' 찾는 청년들",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261224168600505",
+      "category": "문화"
+    },
+    {
+      "title": "美성탄연휴 폭풍 강타…항공편 무더기 결항에 정전·침수피해",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225008500072",
+      "category": "국제"
+    },
+    {
+      "title": "멸종위기 '크리스마스트리' 지키는 산골 마을의 15년 정성",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261224142700062",
+      "category": "사회"
+    },
+    {
+      "title": "\"전국 두 번째로 짧아\" 여수공항 활주로 연장 '촉각'",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261224133600054",
+      "category": "사회"
+    },
+    {
+      "title": "Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmkggzp653n9o?at_medium=RSS&at_campaign=rss",
+      "category": "사회"
+    },
+    {
+      "title": "WP, 한국 출산율 반등 주목…\"기업 출산보너스·혼인증가 덕분\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225008400071",
+      "category": "국제"
+    },
+    {
+      "title": "부산 대학가도 대법원장 탄핵소추 규탄 학생총회 확산",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261224059300051",
+      "category": "사회"
+    },
+    {
+      "title": "'유담 교수 채용 논란' 후폭풍…수사에 학내 반발까지",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261224092900065",
+      "category": "사회"
+    },
+    {
+      "title": "한쪽은 말라가고 한쪽은 잠기고…슈퍼 엘니뇨에 멍드는 남미",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225007300087",
+      "category": "국제"
+    },
+    {
+      "title": "[신간] 가자 참상 알린 알아리르 유고집…'내가 죽어야 한다면'",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261224123900005",
+      "category": "문화"
+    },
+    {
+      "title": "울주민속박물관서 '양인형·코뚜레' 체험…전통·현대 공예 접목",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261224054200057",
+      "category": "문화"
+    },
+    {
+      "title": "리튬값 바닥론 솔솔…내년 中배터리 생산회복에 리튬주 반등 기대",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261224158800008",
+      "category": "경제"
+    },
+    {
+      "title": "李대통령, 진도 해상 선박 충돌에 \"오염확산 방지…안전 유의\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225010000001",
+      "category": "정치"
+    },
+    {
+      "title": "트럼프 \"칩통제법 서명\" 中 \"단호대응\"…휴전연장 하루만에 갈등(종합)",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225003651071",
+      "category": "국제"
+    },
+    {
+      "title": "\"빈집에 낯선 남자들이\"…불법체류 중국인들 몰래 거주",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261224085900060",
+      "category": "사회"
+    },
+    {
+      "title": "최고 5,500 예상했지만…'올해 코스피 전망치' 성적표는 \"낙제점\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261224134200008",
+      "category": "경제"
+    },
+    {
+      "title": "강원 흐리다가 차차 맑아져…낮 최고 9도",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225009200062",
+      "category": "사회"
+    },
+    {
+      "title": "카이스트도 '曺 탄핵소추 규탄' 안건 비상학생총회 개최",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225008900063",
+      "category": "사회"
+    },
+    {
+      "title": "대구·경북, 흐리고 비 또는 눈 내려…낮 기온 3~9도",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225008800053",
+      "category": "사회"
+    },
+    {
+      "title": "충북 흐리고 눈 또는 비…낮 최고 3∼5도",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225008700064",
+      "category": "사회"
+    },
+    {
+      "title": "진도 해상서 화학물 운반선끼리 충돌…인명피해 없어",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225008600054",
+      "category": "사회"
+    },
+    {
+      "title": "Christmas Eve spacewalk crew encounters ‘repeated problems’ during urgent repair",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/videos/cm5yyx78dqego?at_medium=RSS&at_campaign=rss",
       "category": "과학기술"
     },
     {
-      "title": "외신, 韓대학생 '대법원장 탄핵 반대' 시위 보도(종합)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224025651073",
-      "category": "국제"
-    },
-    {
-      "title": "[날씨] 충청·전라·제주는 화이트 크리스마스…빙판길·살얼음 유의",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224159700004",
-      "category": "사회"
-    },
-    {
-      "title": "Bonnie Tyler's family give 100 Christmas hampers to hospital staff who cared for her",
+      "title": "Musicians' emotional tribute to Glen Hansard at Christmas Eve busk",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cjy55lwvqpwyo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/ckwyy4d2d10zo?at_medium=RSS&at_campaign=rss",
       "category": "문화"
     },
     {
-      "title": "당진 우드펠릿 제조 업체서 불…\"화재 진압중\"",
+      "title": "한미 안보협의에 '무역적자' 변수로…방미 앞둔 임웅순號 시험대",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224169400063",
-      "category": "사회"
-    },
-    {
-      "title": "프랑스, 성탄절·새해 앞두고 테러 경계 강화",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224168400081",
-      "category": "국제"
-    },
-    {
-      "title": "달 탐사 본격화하는 中…\"내년 창어7호·란웨1호 비행 임무\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224167600009",
-      "category": "국제"
-    },
-    {
-      "title": "'스페인판 철의 여인'…새 하원의장에 보수당 강경파 정치인",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224165600085",
-      "category": "국제"
-    },
-    {
-      "title": "[인사] 교육부",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224169600530",
-      "category": "사회"
-    },
-    {
-      "title": "금융위 금융정책국장에 '막내' 이동훈 발탁…성과중심 인사(종합)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224142951002",
-      "category": "경제"
-    },
-    {
-      "title": "농협·수협 등 지방 이전 공동 대응…예보도 반발(종합2보)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224081152002",
-      "category": "경제"
-    },
-    {
-      "title": "'갑질' 이해욱 DL 회장, 이사회서 사과…노조, 경찰 고소 예정(종합)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224115251003",
-      "category": "사회"
-    },
-    {
-      "title": "튀르키예, '메이드인 유럽' 맞불…\"방산·안보 협력에도 악영향\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224164700108",
-      "category": "국제"
-    },
-    {
-      "title": "Students fear for final grades after months of university strikes",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cm700wez28kpo?at_medium=RSS&at_campaign=rss",
-      "category": "사회"
-    },
-    {
-      "title": "EU, 세르비아에 \"러시아인 신속 시민권 부여 중단해야\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224164600098",
-      "category": "국제"
-    },
-    {
-      "title": "'장애 딸 학대치사 혐의' 30대 친부, 구속영장 기각",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224164900054",
-      "category": "사회"
-    },
-    {
-      "title": "경북도교육청, 학교 119 비상벨에 112 신고 기능 연계 추진",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224165000053",
-      "category": "사회"
-    },
-    {
-      "title": "李대통령, 대미 현안 회의 주재…'트럼프 압박' 대응 논의",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224163600001",
+      "url": "https://www.yna.co.kr/view/AKR20261224170500504",
       "category": "정치"
     },
     {
-      "title": "\"내년 AI 서버 출하량 증가율 전망치 28∼29%로 하향 조정\"",
+      "title": "'33년 우군서 짐으로'…엔비디아칩 밀수출 통로된 슈퍼마이크로",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224164100003",
+      "url": "https://www.yna.co.kr/view/AKR20261225007100075",
+      "category": "국제"
+    },
+    {
+      "title": "성탄절 전북 오후부터 눈…내일까지 최대 30㎝",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225007900055",
+      "category": "사회"
+    },
+    {
+      "title": "'버터떡 10일·두쫀쿠 17일'…올해 디저트 유행 수명 짧았다",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261224149600030",
+      "category": "경제"
+    },
+    {
+      "title": "성탄절 부산·울산·경남 가끔 비…낮 기온 5∼9도",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225007500051",
+      "category": "사회"
+    },
+    {
+      "title": "美 IPO 조달액 역대 최대인데 건수는 38%↓…초대형 기업 쏠림",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225007000072",
+      "category": "국제"
+    },
+    {
+      "title": "딜러 고용해 홀덤펍 도박장 운영 30대 집유·3천750만원 추징",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261224045000057",
+      "category": "사회"
+    },
+    {
+      "title": "[코스피·코스닥 전 거래일(24일) 주요공시]",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261224165200008",
+      "category": "경제"
+    },
+    {
+      "title": "당진 우드펠릿 제조업체서 불…창고 1동 전소(종합)",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261224169451063",
+      "category": "사회"
+    },
+    {
+      "title": "성탄 전야 이스라엘서 반정부 시위 격화…예루살렘서 7명 체포",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225006400079",
+      "category": "국제"
+    },
+    {
+      "title": "[새만금 새도약] ② 피지컬AI가 그릴 새 미래…'하늘길' 숙제",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261223142700055",
+      "category": "사회"
+    },
+    {
+      "title": "서울 아파트 평균 매매수급, 수요·공급 동등 수준 근접",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261224133300003",
+      "category": "경제"
+    },
+    {
+      "title": "한국 성인 43% 비타민D 부족…흡연자·고위험 음주자 절반 넘어",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261224142300530",
+      "category": "사회"
+    },
+    {
+      "title": "BBC Inside Science",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct978s?at_medium=RSS&at_campaign=rss",
       "category": "과학기술"
     },
     {
-      "title": "중앙일보, 이석준·허흥범 대표 선임…새 경영진 구성 완료",
+      "title": "[AI프리즘] 인터넷 누비는 'AI 학습용 봇'…검색 봇에 1%P차 추격",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224163400005",
-      "category": "문화"
-    },
-    {
-      "title": "서태지 \"부모님 돌보는 중…하고픈 음악 많지만 현재 잠정 휴기\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224163300005",
-      "category": "문화"
-    },
-    {
-      "title": "[표] 주간 코스닥 기관 순매수도 상위종목",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224161100008",
-      "category": "경제"
-    },
-    {
-      "title": "[표] 주간 거래소 외국인 순매수도 상위종목",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224161000008",
-      "category": "경제"
-    },
-    {
-      "title": "[표] 주간 거래소 기관 순매수도 상위종목",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224160900008",
-      "category": "경제"
-    },
-    {
-      "title": "서강대교 고공시위 50대 구속…\"도주·증거인멸 우려\"(종합)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224057251004",
-      "category": "사회"
-    },
-    {
-      "title": "[표] 주간 코스닥 외국인 순매수도 상위종목",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224160800008",
-      "category": "경제"
-    },
-    {
-      "title": "동해 묵호항 선어판매장 화재 16일 만에 다시 문 연다",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224159800062",
-      "category": "사회"
-    },
-    {
-      "title": "[인사] EBN(이비뉴스산업경제)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224162600505",
-      "category": "문화"
-    },
-    {
-      "title": "[인사] KB국민카드·KB신용정보",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224162100002",
-      "category": "경제"
-    },
-    {
-      "title": "댄서 가비, 결혼·임신 발표…예비신랑은 3세 연하 싱어송라이터",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224161700005",
-      "category": "문화"
-    },
-    {
-      "title": "Drone restrictions introduced at over 150 UK defence sites",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss",
-      "category": "정치"
-    },
-    {
-      "title": "Mum of boy, 6, with childhood dementia targeted by scammers raising money in her name",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cm200pv5kye5o?at_medium=RSS&at_campaign=rss",
-      "category": "사회"
-    },
-    {
-      "title": "안산 아파트공사장서 하역작업하던 트럭운전자 자재에 깔려 사망",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224159500061",
-      "category": "사회"
-    },
-    {
-      "title": "李대통령 \"공무원 AI역량 강화해야\"…靑, 직원 대상 테스트 방침",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224159300001",
-      "category": "정치"
-    },
-    {
-      "title": "[영상] 혼자가 익숙한 세대라고?! 학생총회의 놀라운 대반전",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224158900797",
-      "category": "사회"
-    },
-    {
-      "title": "싱가포르 버스 기사, 차 45대 충돌…2시간여 폭주끝 경찰에 사살",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224158300084",
-      "category": "국제"
-    },
-    {
-      "title": "혈액·소변검사 위수탁 제도 27년만에 개편…재위탁 원칙적 금지",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224158200530",
-      "category": "사회"
-    },
-    {
-      "title": "상하이 '무허가 차량호출 퇴출'에 혼란…\"택시 1만대 늘릴 것\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224153200089",
-      "category": "국제"
-    },
-    {
-      "title": "[인사] SBS 미디어그룹",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224158500005",
-      "category": "문화"
-    },
-    {
-      "title": "직내괴 징계 임원이 협업상 수상조직 대표자로…네이버 '시끌'",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224155800017",
-      "category": "사회"
-    },
-    {
-      "title": "中관영매체 일제히 장진호 전투 부각…\"오늘은 승리 76주년\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224157100083",
-      "category": "국제"
-    },
-    {
-      "title": "제주항공 참사 2주기 앞두고 전남광주서 추모·진상규명 목소리",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224157400054",
-      "category": "사회"
-    },
-    {
-      "title": "일본은행 총재 \"AI 동향, 금리인상 시기·속도 결정시 중요변수\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224156600073",
-      "category": "국제"
-    },
-    {
-      "title": "檢미래위, '김용 금품수수 사건' 진상조사 중간보고 받아",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224156100004",
-      "category": "사회"
-    },
-    {
-      "title": "대구 달성군, 새마을금고중앙회 등 공공기관 4곳 유치 추진",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224154900053",
-      "category": "사회"
-    },
-    {
-      "title": "강원 2차 이전 공공기관 18곳 모두 원주로…강릉서 반발 확산",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224154100062",
-      "category": "사회"
-    },
-    {
-      "title": "전재수 \"공공기관 이전 부산 홀대?…정치권, 할일하고 비판해야\"(종합)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224018851051",
-      "category": "사회"
-    },
-    {
-      "title": "[인사] KB금융지주·KB국민은행",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224152100002",
-      "category": "경제"
-    },
-    {
-      "title": "내년 1월 국고채 15조5천억원 발행…재정증권은 미발행",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224153100002",
-      "category": "경제"
-    },
-    {
-      "title": "[영상] 영어 몰라도 괜찮아…뮤지컬 '해밀턴'의 영리한 전개",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224082500893",
-      "category": "문화"
-    },
-    {
-      "title": "크리스마스 서해안 '대설'…오후부터 한파, 토요일 아침 -16도",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224151800530",
-      "category": "사회"
-    },
-    {
-      "title": "[쇼츠] '안목이' 또 위기…선박 맴돌고 찢긴 상처도",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224154400704",
-      "category": "사회"
-    },
-    {
-      "title": "[방송소식] JTBC '히든싱어', 아홉 번째 시즌 제작",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224152900005",
-      "category": "문화"
-    },
-    {
-      "title": "[인사] 충북 옥천군",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224153400064",
-      "category": "사회"
-    },
-    {
-      "title": "부산 사상구 공장서 전기히터 과열 추정 불…인명 피해 없어",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224152400051",
-      "category": "사회"
-    },
-    {
-      "title": "부산 북구의회 예산안 뒤늦게 가결…강서구는 여전히 진통",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224145500051",
-      "category": "사회"
-    },
-    {
-      "title": "대법원장 탄핵 관련 연세대 미래캠퍼스 비상 학생총회 소집 의결",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224152600062",
-      "category": "사회"
-    },
-    {
-      "title": "[동정] 초당대 정행준 교수, 민주평통 의장 표창",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224152000054",
-      "category": "사회"
-    },
-    {
-      "title": "대구·경북 대학가 대법원장 탄핵 반대 총회 추진 속 찬성 집회",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224143600053",
-      "category": "사회"
-    },
-    {
-      "title": "현대건설, 디에이치 반포124 갤러리 개관…내년 1월 분양",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224150300003",
-      "category": "경제"
-    },
-    {
-      "title": "[영상] 제주바다 방류 '안목이' 위기…여전히 선박 맴돌고 찢긴 상처도",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224147200704",
-      "category": "사회"
-    },
-    {
-      "title": "[영상] 레슬링 형제 엇갈린 운명…형은 태극마크, 동생은 추방 위기",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224150500797",
-      "category": "사회"
-    },
-    {
-      "title": "[인사] KB캐피탈",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224151700002",
-      "category": "경제"
-    },
-    {
-      "title": "KB금융, 최고포용금융책임자 지정…정보보호 조직도 강화",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224150100002",
-      "category": "경제"
-    },
-    {
-      "title": "[게시판] 한경협 최고경영자과정 총동문회장에 백명식 금성피엠 회장",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224136200003",
-      "category": "경제"
-    },
-    {
-      "title": "한은, 1월 최대 7.4조원 규모 통화안정증권 발행",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224148600002",
-      "category": "경제"
-    },
-    {
-      "title": "이란 혁명수비대 \"호르무즈 해협서 美 무인정 'GARC' 파괴\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224148400079",
-      "category": "국제"
-    },
-    {
-      "title": "경남교육청, 학생맞춤통합지원 민관 협의체 내년 초 출범",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224149900052",
-      "category": "사회"
-    },
-    {
-      "title": "日법원, '흉기들고 中대사관 침입' 前자위대 장교 집행유예 판결(종합)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224077051073",
-      "category": "국제"
-    },
-    {
-      "title": "李대통령 \"기득권 저항·압력에 주저 말고 꿋꿋이 정책 추진\"(종합)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224108051001",
-      "category": "정치"
-    },
-    {
-      "title": "트럼프, 쿠바 공습카드 만지작…지도부 암살작전도 검토",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224144400009",
-      "category": "국제"
-    },
-    {
-      "title": "육일씨엔에쓰 \"종속회사 컴버스테크 주식 28억원에 추가취득\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224148900008",
-      "category": "경제"
-    },
-    {
-      "title": "265번째 헌혈로 마침표…69세 어르신의 '헌혈 졸업'",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224147400055",
-      "category": "사회"
-    },
-    {
-      "title": "경북도, 2029년까지 42억 들여 원전해체 전문인력 양성",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224146100053",
-      "category": "사회"
-    },
-    {
-      "title": "강도살인 지성오 구속기소…\"다른 사건 합의금 압박에 범행\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224142000063",
-      "category": "사회"
-    },
-    {
-      "title": "국고채 금리 대체로 하락…\"미래기금 수급 기대\"(종합)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224142451008",
-      "category": "경제"
-    },
-    {
-      "title": "[게시판] 행안부, 성탄절 명동 인파 안전관리 대책 점검",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224050400530",
-      "category": "사회"
-    },
-    {
-      "title": "中외교부 \"美반도체법안, 미중 무역합의 심각 위배…시행말아야\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224144500083",
-      "category": "국제"
-    },
-    {
-      "title": "[쇼츠] 주유 중인데 테이저건을?…\"죽는 줄 알았다\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224146000704",
-      "category": "국제"
-    },
-    {
-      "title": "故조석래 효성 명예회장 살해 의혹…서울대병원 의료진 수사(종합)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224134900004",
-      "category": "사회"
-    },
-    {
-      "title": "'세종 중학교 흉기 살인' 김건학 구속기소…보복살인 혐의",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224140400063",
-      "category": "사회"
-    },
-    {
-      "title": "대구시민단체 \"2차 공공기관 이전, 지역과 실질적 상생해야\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224118300053",
-      "category": "사회"
-    },
-    {
-      "title": "순천서 전남광주 9호 공공산후조리원 개원",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224144600054",
-      "category": "사회"
-    },
-    {
-      "title": "'Isolating' but 'hopeful': Making the most of Christmas without a job",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cr62p6vgvjyxo?at_medium=RSS&at_campaign=rss",
-      "category": "경제"
-    },
-    {
-      "title": "오색케이블카 허가 적법…대법원, 환경단체·주민 상고 기각(종합)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224107051062",
-      "category": "사회"
-    },
-    {
-      "title": "[부고] 김용숙(청주시 대중교통과장)씨 모친상",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224145200064",
-      "category": "사회"
-    },
-    {
-      "title": "[인사] 공정거래위원회",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224144800002",
-      "category": "경제"
-    },
-    {
-      "title": "울산신항 동방파제 보강공사 준공…\"기후변화·태풍 대응 강화\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224143500057",
-      "category": "사회"
-    },
-    {
-      "title": "[영상] 주유 중인 남성에 테이저건 쏘자 불길…美경찰 '화들짝'",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224122300704",
-      "category": "국제"
-    },
-    {
-      "title": "'안전의무 소홀' 나희승 코레일 前사장 해임 소송 2심서 승소",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224144300004",
-      "category": "사회"
-    },
-    {
-      "title": "경남 의회·정당, 공공기관 이전 연일 규탄…계획 재검토 촉구(종합2보)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224076952052",
-      "category": "사회"
-    },
-    {
-      "title": "금양그린파워 \"강동그린에너지 주식 156억원에 추가취득\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224144100008",
-      "category": "경제"
-    },
-    {
-      "title": "금융위 신임 금융정책국장에 이동훈 대변인",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224142900002",
-      "category": "경제"
-    },
-    {
-      "title": "창원·마산권역 '500원 식당' 겨울방학 때 운영…아동 결식예방",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224141600052",
-      "category": "사회"
-    },
-    {
-      "title": "국고채 금리 대체로 하락…3년물 연 3.456%",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224142400008",
-      "category": "경제"
-    },
-    {
-      "title": "성탄절 연휴 -13도 한파에 서울시 취약계층 보호·제설 대응",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224133800004",
-      "category": "사회"
-    },
-    {
-      "title": "정책소통 최우수 사례에 문체부 '스포츠·공연 암표 이제 그만'",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224141000005",
-      "category": "문화"
-    },
-    {
-      "title": "해군, 日 '독도 억지' 나흘만에 독도 방어훈련…日 항의(종합)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224080251504",
-      "category": "국제"
-    },
-    {
-      "title": "[신년사] 전재수 \"모든 길이 부산으로 통한다…해양수도 완성\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224139900051",
-      "category": "사회"
-    },
-    {
-      "title": "순천 목욕탕 건식사우나서 불…10여명 대피",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224139000054",
-      "category": "사회"
-    },
-    {
-      "title": "취임 후 첫 '현장점검' 김규하 합참의장 \"적 도발시 철저히 응징\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224138500504",
-      "category": "정치"
-    },
-    {
-      "title": "'지방선거 금품제공' 조병길 전 사상구청장, 첫 공판 혐의 인정",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224137100051",
-      "category": "사회"
-    },
-    {
-      "title": "충주시·진천군, 기후부 주관 '분산에너지 특화지역' 선정",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224136700064",
-      "category": "사회"
-    },
-    {
-      "title": "中 랴오닝성 앞바다서 어선 전복…7명 실종·3명 구조",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224137900009",
-      "category": "국제"
-    },
-    {
-      "title": "티맵모빌리티, 골드만삭스 품으로…6천억원에 인수",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224137400017",
-      "category": "경제"
-    },
-    {
-      "title": "[표] 코스피 지수선물·옵션 시세표(24일)-3",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224139500008",
-      "category": "경제"
-    },
-    {
-      "title": "[인사] 경남 통영시",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224138900052",
-      "category": "사회"
-    },
-    {
-      "title": "임웅순, 美루비오와 첫 통화서 \"대미흑자, 불공정 무역 탓 아냐\"(종합)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224026151504",
-      "category": "정치"
-    },
-    {
-      "title": "의령군, 주민참여예산 평가 최우수…특별교부세 4억원 확보",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224138000052",
-      "category": "사회"
-    },
-    {
-      "title": "SKY 수시 최초 합격자 2천540명 등록포기…6년새 최다",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224130400530",
-      "category": "사회"
-    },
-    {
-      "title": "미얀마 대통령 \"평화로운 성탄절 위해 반군과 36시간 일시휴전\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224126100084",
-      "category": "국제"
-    },
-    {
-      "title": "중국에 기술유출한 LG디스플레이 前직원 2심 징역 8년·벌금 7억",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224134300004",
-      "category": "사회"
-    },
-    {
-      "title": "출구 못 찾는 與…대학생엔 거듭 대화 손짓·曺 공세수위는 높여(종합)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224072251001",
-      "category": "정치"
-    },
-    {
-      "title": "정준호 의원 \"광주역·문화전당 연계 문화예술 거점 조성해야\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224135200054",
-      "category": "사회"
-    },
-    {
-      "title": "[인사] 농림축산식품부",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224135400030",
-      "category": "사회"
-    },
-    {
-      "title": "몸싸움 상대방 엘리베이터 통로로 추락하게 한 20대 구속 송치",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224130800061",
-      "category": "사회"
-    },
-    {
-      "title": "[영상] 中산시성 화학공장 폭발…최소 2명 사망, 1천여명 대피",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224134600704",
-      "category": "국제"
-    },
-    {
-      "title": "[인사] 경남 김해시",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224135700052",
-      "category": "사회"
-    },
-    {
-      "title": "국민의힘 강원 \"병상 기준·상급종합병원 지정 결과 재검토하라\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224136000062",
-      "category": "정치"
-    },
-    {
-      "title": "해수부, 저수온 예·경보 '주의' 단계 발령",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224132100030",
-      "category": "경제"
-    },
-    {
-      "title": "신민아, 연말 맞아 총 2억6천만원 기부",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224135600005",
-      "category": "문화"
-    },
-    {
-      "title": "[인사] 금융위원회",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224134800002",
-      "category": "경제"
-    },
-    {
-      "title": "[특징주] 삼전·닉스, 트럼프 반도체 수출통제 제동에 상승 마감(종합)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224035951008",
-      "category": "경제"
-    },
-    {
-      "title": "산타랠리 불씨? 코스피 이틀 연속 올랐지만 0.4% '찔끔' 상승(종합)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224123251008",
-      "category": "경제"
-    },
-    {
-      "title": "강원농협, 지역 대표 브랜드와 상생협력 업무협약",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224133200062",
-      "category": "사회"
-    },
-    {
-      "title": "울산 남구, 학교·민간시설 4곳 부설주차장 106면 무료 개방",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224129200057",
-      "category": "사회"
-    },
-    {
-      "title": "'정교유착' 한학자 2심 징역 2년4개월로 늘어…法 \"법질서 무시\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224129600004",
-      "category": "사회"
-    },
-    {
-      "title": "트럼프 \"이란 타격 급한일 아냐\"…아이젠코트 만난뒤 신중 기류",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224126500009",
-      "category": "국제"
-    },
-    {
-      "title": "다카이치 \"해상보안청 예산 67% 증액\"…해상 경비·무인기 강화",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224125200073",
-      "category": "국제"
-    },
-    {
-      "title": "농협중앙회, 겨울철 재해 복구에 6천435억원 추가 투입(종합)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224108251030",
-      "category": "사회"
-    },
-    {
-      "title": "[신간] 조선은 무능하고 문약하지 않았다…'화력의 나라'",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224129800005",
-      "category": "문화"
-    },
-    {
-      "title": "[르포] 한강서 '풍덩' 소리 듣고 드론 띄운 AI…수분만에 인명구조",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224128200017",
-      "category": "사회"
-    },
-    {
-      "title": "張 194km 도보투쟁·鄭 서울 피켓시위…'曺탄핵' 여론전 사활(종합)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224050951001",
-      "category": "정치"
-    },
-    {
-      "title": "경기북부·제주에 첫 상급종합병원…전국 47곳 지정(종합)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261223177351530",
-      "category": "사회"
-    },
-    {
-      "title": "[게시판] 경실련 신임 정책위원장에 조연성 덕성여대 교수",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224129500004",
-      "category": "사회"
-    },
-    {
-      "title": "조폐공사, 국산 효소 제품에 'K-브랜드 국가인증상표' 첫 적용",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224128800063",
-      "category": "사회"
-    },
-    {
-      "title": "7년째 전달한 온기…울주 복지단체 위원, 아동·청소년 성금",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224117900057",
-      "category": "사회"
-    },
-    {
-      "title": "강원권 상급종합병원은 원주 1곳뿐…도, 진료권역 개편 건의",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224127200062",
-      "category": "사회"
-    },
-    {
-      "title": "[특징주] 방산주, 장중 강세보이다 상승분 반납 마감(종합)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224041651008",
-      "category": "경제"
-    },
-    {
-      "title": "원/달러 환율, 연휴 앞두고 1,330원대 중반 하락",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224128000002",
-      "category": "경제"
-    },
-    {
-      "title": "세종 소방관 2명, 특별성과 포상금 1천만원 공동모금회에 기부",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224121200063",
-      "category": "사회"
-    },
-    {
-      "title": "'동백림사건' 故윤이상 작곡가, 59년 만에 재심서 무죄",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224124800004",
-      "category": "사회"
-    },
-    {
-      "title": "[표] 코스닥 외국인 순매수도 상위종목(24일)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224125800008",
-      "category": "경제"
-    },
-    {
-      "title": "[표] 코스닥 기관 순매수도 상위종목(24일)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224125900008",
-      "category": "경제"
-    },
-    {
-      "title": "[표] 거래소 외국인 순매수도 상위종목(24일)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224125600008",
-      "category": "경제"
-    },
-    {
-      "title": "[외환] 원/달러 환율 3.5원 내린 1,335.4원(15:30 기준가)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224121500002",
-      "category": "경제"
-    },
-    {
-      "title": "공공기관 유치 불발된 경주·포항…재검토 요구·후속 대응(종합)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224104651053",
-      "category": "사회"
-    },
-    {
-      "title": "외국환시세(12월24일·15:30 기준가)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224123600002",
-      "category": "경제"
-    },
-    {
-      "title": "[표] 거래소 기관 순매수도 상위종목(24일)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224125700008",
-      "category": "경제"
-    },
-    {
-      "title": "How a small audio drama studio is landing big names",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cmlydqkk7gdko?at_medium=RSS&at_campaign=rss",
-      "category": "문화"
-    },
-    {
-      "title": "[인사] 충남도",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224122200063",
-      "category": "사회"
-    },
-    {
-      "title": "[인사] 행정안전부",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224126000530",
-      "category": "사회"
-    },
-    {
-      "title": "고물가에 日 직장인 35% \"점심값 2천500원 미만\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224124500009",
-      "category": "국제"
-    },
-    {
-      "title": "\"이름 먼저 검색해보세요\" 익산시, 공무원 사칭 예방서비스 운영",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224107300055",
-      "category": "사회"
-    },
-    {
-      "title": "'학생 창의·진로 체험 거점' 울산학생창의누리관 개관",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224118900057",
-      "category": "사회"
-    },
-    {
-      "title": "[속보] '정교유착' 한학자 통일교 총재 2심서 징역 2년→2년4개월",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224125400004",
-      "category": "사회"
-    },
-    {
-      "title": "[신간] 글의 주인으로 남는 법…'강원국의 AI와 함께 글쓰기'",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224124400005",
-      "category": "문화"
-    },
-    {
-      "title": "[군산소식] 세아베스틸, 14년째 '산타데이'…복지시설 17곳에 선물",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224121100055",
-      "category": "사회"
-    },
-    {
-      "title": "인천 영종구, 행정대집행으로 도심 방치폐기물 7t 처리",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224124300065",
-      "category": "사회"
-    },
-    {
-      "title": "경남 의회·정당, 공공기관 이전 연일 규탄…배치기준 공개 요구(종합)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224076951052",
-      "category": "사회"
-    },
-    {
-      "title": "[특징주] AI솔루션 기업 제논, 코스닥 입성 첫날 185% 상승(종합)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224038651008",
-      "category": "경제"
-    },
-    {
-      "title": "[게시판] 대구도시개발공사 등, 신공항 편입 주민 방한용품 지원",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224124100053",
-      "category": "사회"
-    },
-    {
-      "title": "연말 음주단속 피해 도망친 운전자, 골목 추격전 끝 붙잡혀",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224123000054",
-      "category": "사회"
-    },
-    {
-      "title": "[표] 투자자별 매매동향(24일)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224123700008",
-      "category": "경제"
-    },
-    {
-      "title": "\"몸도 가볍고 자신감 생겨\"…울주 노인, 태권도 승급심사 도전",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224117700057",
-      "category": "사회"
-    },
-    {
-      "title": "코스피, 성탄연휴 앞두고 0.4% 상승 마감…코스닥은 하락",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224123200008",
-      "category": "경제"
-    },
-    {
-      "title": "[코스닥] 3.30p(0.45%) 내린 737.23(장종료)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224122000008",
-      "category": "경제"
-    },
-    {
-      "title": "[코스피] 22.99p(0.44%) 오른 5,246.43(장종료)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224121900008",
-      "category": "경제"
-    },
-    {
-      "title": "'내란가담' 김명수 前합참의장 1심 무죄…특검 \"납득안돼 항소\"(종합)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224115051004",
-      "category": "사회"
-    },
-    {
-      "title": "박수현 충남지사, 이전기관 임직원에 편지…개인 전화번호 공유",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224119500063",
-      "category": "사회"
-    },
-    {
-      "title": "쏘카, 제주서 자율주행 상용화 추진…제주도·현대차 등과 협약",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224120700030",
-      "category": "사회"
-    },
-    {
-      "title": "'시비 걸면 10만원' 제안에 車창문 때리고 생중계한 20대 실형",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224118700065",
-      "category": "사회"
-    },
-    {
-      "title": "강원 상급종합병원 2곳→1곳 축소…도의회 \"의료 공백 우려\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224119400062",
-      "category": "사회"
-    },
-    {
-      "title": "울주민속박물관·창녕박물관, '뮤지엄 이음' 우수기관",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224117600057",
-      "category": "문화"
-    },
-    {
-      "title": "인천 전략산업에 3년간 3조원 금융지원…시·수출입은행 협약",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224073300065",
-      "category": "경제"
-    },
-    {
-      "title": "[속보] '동백림 사건' 故윤이상 작곡가 재심서 무죄 선고",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224120900004",
-      "category": "사회"
-    },
-    {
-      "title": "Tracy Beaker star's struggle with perimenopause at 34",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c5n4e0ede7ewo?at_medium=RSS&at_campaign=rss",
-      "category": "문화"
-    },
-    {
-      "title": "공소청, 음주운전하다 청소차 들이받은 배우 고경표 약식기소",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224117300004",
-      "category": "사회"
-    },
-    {
-      "title": "'베테랑' 은퇴 연구자 기업에 투입하니…자금 유치하고 매출↑",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224114000017",
-      "category": "경제"
-    },
-    {
-      "title": "Almost four out of 10 pints are short measures",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cq8jj7497jw9o?at_medium=RSS&at_campaign=rss",
-      "category": "경제"
-    },
-    {
-      "title": "Oh yes it is! Panto proving a lifeline for theatres",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cm0ev3nd7qqgo?at_medium=RSS&at_campaign=rss",
-      "category": "문화"
-    },
-    {
-      "title": "거래소, 21개 증권사와 내년 파생상품 시장조성계약 체결",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224118600008",
-      "category": "경제"
-    },
-    {
-      "title": "Record numbers juggling two jobs, university says",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c9gkk75zevkko?at_medium=RSS&at_campaign=rss",
-      "category": "경제"
-    },
-    {
-      "title": "충주·제천시장 \"공공기관 이전 소외…북부권 발전 방안 내놔야\"(종합)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224076751064",
-      "category": "사회"
-    },
-    {
-      "title": "\"가족유대 약화에 따른 사회적 고립 탓\"…미국 무연고 사망 실상",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224114200005",
-      "category": "문화"
-    },
-    {
-      "title": "안양시, 관악역~안양수목원 노선 자율주행 셔틀 운행 시작",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224116300061",
-      "category": "사회"
-    },
-    {
-      "title": "Beavers return to valley after 500-year absence",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cr1553welkl7o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.yna.co.kr/view/AKR20261224133400017",
       "category": "과학기술"
     },
     {
-      "title": "중대본, 이달 5∼6일 호우·우박 피해 복구비 133억 투입",
+      "title": "주미 中대사관, 트럼프 美칩통제법 서명 방침에 \"단호 대응\"",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224113600530",
-      "category": "사회"
-    },
-    {
-      "title": "순천향대천안병원, 상급종합병원 재진입…충남 2곳으로 늘어(종합)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224041551063",
-      "category": "사회"
-    },
-    {
-      "title": "경남변호사회, 우수 사법경찰관 3명 선정…\"눈높이 맞춘 수사\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224116200052",
-      "category": "사회"
-    },
-    {
-      "title": "지방이전 상호금융, 반대 투쟁 \"민간조합 자율성 침해\"(종합)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224081151002",
-      "category": "경제"
-    },
-    {
-      "title": "[게시판] 한국거래소, 제53보병사단에 위문금 전달",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224116600008",
-      "category": "경제"
-    },
-    {
-      "title": "中, 대만 동부 해역 2차 단속…\"日·필리핀이 권익 침해\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224114800009",
+      "url": "https://www.yna.co.kr/view/AKR20261225006900071",
       "category": "국제"
     },
     {
-      "title": "'양주 세무지서' 내년 4월 개청…시, 행정지원",
+      "title": "전남광주 '화이트 크리스마스'…최대 30㎝ 이상 눈",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224115700060",
+      "url": "https://www.yna.co.kr/view/AKR20261225007400054",
       "category": "사회"
     },
     {
-      "title": "'치매 노모 추행·학대치사' 50대 아들 2심도 징역 6년",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224114400061",
-      "category": "사회"
-    },
-    {
-      "title": "갑질 논란 이해욱 DL그룹 회장, 이사회서 사과…조치 수용키로",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224115200003",
-      "category": "경제"
-    },
-    {
-      "title": "전북환경청, 환경영향평가 협의내용 미이행 사업장 3곳 적발",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224106400055",
-      "category": "사회"
-    },
-    {
-      "title": "국힘, 전남대 탄핵규탄 결의에 \"정치가 넘지 못한 지역 벽 넘어\"(종합)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224054951001",
-      "category": "정치"
-    },
-    {
-      "title": "강릉 메타버스 체험관 방문객 10만명 돌파…신규 콘텐츠 도입",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224115300062",
-      "category": "사회"
-    },
-    {
-      "title": "I struggle to eat since having cancer - Christmas is daunting",
+      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cm98xx71ex6ko?at_medium=RSS&at_campaign=rss",
-      "category": "사회"
-    },
-    {
-      "title": "조영남이 본 101명의 스타들…\"윤여정이 내겐 가장 빛나는 천재\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224108800005",
-      "category": "문화"
-    },
-    {
-      "title": "[인터뷰] 고이즈미 日방위상 \"북러협력 심각한 우려…韓과 드론 등 협력\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224104500073",
+      "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
       "category": "국제"
     },
     {
-      "title": "£50k reward offered in hunt for ex-minister's stolen medals",
+      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss",
-      "category": "정치"
-    },
-    {
-      "title": "[인사] 경남 밀양시",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224114700052",
-      "category": "사회"
-    },
-    {
-      "title": "제주교육청, 초등 3개교서 방학 돌봄 급식 시범 실시",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224114300056",
-      "category": "사회"
-    },
-    {
-      "title": "'수원 마약 영상' 30대 징역 1년…촬영 당일 투약은 확인 안돼",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224110100061",
-      "category": "사회"
-    },
-    {
-      "title": "한국거래소, 차기 이사장 선임 위한 후보추천위 구성 완료",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224113700008",
-      "category": "경제"
-    },
-    {
-      "title": "도봉구, 민선9기 첫 조직개편…경제엔진담당관·통합돌봄과 신설",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224110600004",
-      "category": "문화"
-    },
-    {
-      "title": "해남군, 축산기자재 종합물류센터 준공",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224111300054",
-      "category": "사회"
-    },
-    {
-      "title": "강원경찰, 고속도로 암행 순찰 강화…'캥거루 운전'도 잡는다",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224112100062",
-      "category": "사회"
-    },
-    {
-      "title": "동해안 해경, 연말연시 안전 관리 총력…'파도부터 먼지까지'",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224111700062",
-      "category": "사회"
-    },
-    {
-      "title": "경남도, 시금치 습해·사과 열과 피해에 연내 재난지원금 지급",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224110700052",
-      "category": "사회"
-    },
-    {
-      "title": "세계의 날씨(12월24일)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224112400009",
-      "category": "국제"
-    },
-    {
-      "title": "[인사] 강원 양구군",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224110400062",
-      "category": "사회"
-    },
-    {
-      "title": "가평군, 지방재정 평가 '대통령상'…12억원 확보",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224113400060",
-      "category": "사회"
-    },
-    {
-      "title": "中, '미국의 WTO 의무 위반' 보고서 공개…\"공급망 교란\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224107600009",
-      "category": "국제"
-    },
-    {
-      "title": "블룸버그 \"北 대러 무기 공급 사실상 중단…드론 활용 증가 탓\"(종합)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224081351009",
-      "category": "국제"
-    },
-    {
-      "title": "제주서 독도까지 참다랑어 알 발견…새로운 산란장 형성 가능성",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224090400051",
-      "category": "사회"
-    },
-    {
-      "title": "고양시, AI 기반 실시간 교통신호 기술 실증 업무협약",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224111500060",
+      "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
       "category": "과학기술"
     },
     {
-      "title": "대만, 1인당 40만원 'AI 보너스' 내달 지급 시작",
+      "title": "성탄절 대전·세종·충남 오후부터 눈…서해안 시간당 1∼3㎝",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224106700009",
-      "category": "국제"
-    },
-    {
-      "title": "본그룹 \"랜섬웨어 공격 관련 개인정보 유출 없음 확인\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224109900030",
-      "category": "경제"
-    },
-    {
-      "title": "더보이즈, 24∼27일 KSPO돔 공연…새 소속사서 첫 콘서트",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224108400005",
-      "category": "문화"
-    },
-    {
-      "title": "'사무실 무상대여' 혐의 부산 강서구청장, 첫 공판서 혐의 부인",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224090200051",
-      "category": "정치"
-    },
-    {
-      "title": "강원 이전 공공기관 18곳 원주에 집중…\"균형발전 맞나\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224107800062",
-      "category": "정치"
-    },
-    {
-      "title": "오세훈 \"무도한 운동권 정치, '헌정수호세대'가 밀어내고 있어\"(종합)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224033251004",
-      "category": "정치"
-    },
-    {
-      "title": "13년 버틴 종교단체 불법 건축물…기장군, 체납금 113억원 징수",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224095500051",
-      "category": "문화"
-    },
-    {
-      "title": "전남광주 소비자심리지수 6월이후 하락…이달 '100' 무너져",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224105500054",
-      "category": "경제"
-    },
-    {
-      "title": "[바이오스냅] 한미사이언스·한미약품, 지역사회공헌 최고등급 획득",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224106500017",
+      "url": "https://www.yna.co.kr/view/AKR20261225006800063",
       "category": "사회"
     },
     {
-      "title": "김희재 팬클럽, 사랑의열매에 2천300만원 기부…6년째 나눔",
+      "title": "트럼프, 쿠바 공격 여부에 \"몇주 안에 판단 내리겠다\"",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224102700371",
-      "category": "문화"
-    },
-    {
-      "title": "선관위특검, 수사기간 연장·공소유지 변호사 등 법개정 요청",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224105700004",
-      "category": "정치"
-    },
-    {
-      "title": "AI로 집 화재 대피로 확인…인천소방본부, 교육프로그램 개발",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224097200065",
-      "category": "사회"
-    },
-    {
-      "title": "춘천시, 소나무재선충병 확산 차단…민·관·군 공동방제",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224091100062",
-      "category": "사회"
-    },
-    {
-      "title": "美 타임 선정 최고의 K-드라마에 tvN '100일의 거짓말'",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224096400005",
-      "category": "문화"
-    },
-    {
-      "title": "[부고] 전진국(CGN 대표)씨 장인상",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224105900505",
-      "category": "문화"
-    },
-    {
-      "title": "무신사, 강남·명동 편집숍 정리…전문 매장 강화",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224102300030",
-      "category": "문화"
-    },
-    {
-      "title": "美中, 무역휴전 6개월 연장…반도체·희토류 갈등은 여전(종합2보)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224007552071",
+      "url": "https://www.yna.co.kr/view/AKR20261225005500071",
       "category": "국제"
     },
     {
-      "title": "[인사] 세계일보",
+      "title": "\"은총이 모든 이에게 가득하길\"…오늘 전국서 성탄 예배·미사",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224102000505",
+      "url": "https://www.yna.co.kr/view/AKR20261224139700005",
       "category": "문화"
     },
     {
-      "title": "박완수, 청와대·국토부에 '공공기관 이전 전면 재검토' 촉구",
+      "title": "장동혁, '조희대 탄핵 반대' 이틀째 도보투쟁…평택서 시국선언",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224102500052",
+      "url": "https://www.yna.co.kr/view/AKR20261224170300001",
       "category": "정치"
     },
     {
-      "title": "李대통령 \"공공기관, 개별 이해관계 넘어 국가 발전에 동참해야\"",
+      "title": "조 대법원장, 직접 헌재 변론 나서나…29일 첫 변론준비기일",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224103600001",
+      "url": "https://www.yna.co.kr/view/AKR20261224174200004",
       "category": "정치"
     },
     {
-      "title": "우즈베키스탄 전 정보기관 수장 부패 혐의로 15년형 선고",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224102800009",
-      "category": "국제"
-    },
-    {
-      "title": "성탄절 앞두고 '산타'된 육군 11사단 장병…홍천 참전용사 위문",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224102400062",
-      "category": "정치"
-    },
-    {
-      "title": "[과학스냅] 과천과학관, 첨단기술관 재개관…수소에너지·AI 전시",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224101100017",
-      "category": "문화"
-    },
-    {
-      "title": "전북대 약대 유치 이끈 황기준 명예교수, 또 1억 기부",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224101800055",
-      "category": "사회"
-    },
-    {
-      "title": "밥퍼 성탄예배…\"여러분을 대접하는 것이 예수님을 대접하는 것\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224100800004",
-      "category": "문화"
-    },
-    {
-      "title": "강유정, 젊은 서점인들과 대화…\"힙하고 섬세한 정책 만들겠다\"(종합)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224024551005",
-      "category": "문화"
-    },
-    {
-      "title": "호남 반도체 산단 토지거래허가구역 94% 해제 공고(종합)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224066951054",
-      "category": "경제"
-    },
-    {
-      "title": "[경제스냅] 카뱅, 글로벌 금융AI 학회서 '금융상황 예측 연구' 우수논문",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224100100002",
-      "category": "경제"
-    },
-    {
-      "title": "완주군의회 \"농협중앙회 등 주요 기관 전북 이전 환영\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224100500055",
-      "category": "경제"
-    },
-    {
-      "title": "[게시판] 김영준 쿠팡파이낸셜 대표, 사람 살리는 금융 캠페인 참여",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224100600030",
-      "category": "경제"
-    },
-    {
-      "title": "퇴직 수의직 공무원도 가축방역관 위촉…현장 인력 공백 해소",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224097900030",
-      "category": "경제"
-    },
-    {
-      "title": "울산시의회, 울산경제일자리진흥원장 후보 청문보고서 채택",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224097400057",
-      "category": "경제"
-    },
-    {
-      "title": "[속보] 李대통령 \"공공기관 독립성, 소재지 따라 결정되는 것 아냐\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224099500001",
-      "category": "정치"
-    },
-    {
-      "title": "'파주 경의·중앙선 지하화' 정부 철도 종합계획 반영",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224096600060",
-      "category": "경제"
-    },
-    {
-      "title": "넥스트레이드, 내달 거래종목 630개로 확대…카카오 등 신규 편입",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224093800008",
-      "category": "경제"
-    },
-    {
-      "title": "'반응폭발상'부터 '열정만렙상'까지…울주군 홍보인들 교류의 장",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224061400057",
-      "category": "문화"
-    },
-    {
-      "title": "11개 부처·기관 모여 '6·25 유해발굴' 성과 확대 방안 모색",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224096100504",
-      "category": "정치"
-    },
-    {
-      "title": "이임성 조작기소특검, 특검법 대응 법률지원단 면담…의견 청취",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224095600004",
-      "category": "정치"
-    },
-    {
-      "title": "윤재옥 \"2차이전 대상 중 49곳은 비공공기관…이전 취소해야\"(종합)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224062751001",
-      "category": "정치"
-    },
-    {
-      "title": "가수 김다현, 진안 마이산 소재 자작곡 음원 발매",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224089200055",
-      "category": "문화"
-    },
-    {
-      "title": "토스증권 \"연금저축 가입자 20∼40대 집중…미국 지수투자 선호\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224079600008",
-      "category": "경제"
-    },
-    {
-      "title": "국민 76% 현재 의료에 만족…2045년 '나아질 것' 37%뿐",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224027000530",
-      "category": "사회"
-    },
-    {
-      "title": "서울 아파트 주간 매매가격 0.11%↓…3년8개월만에 최대폭",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224076100003",
-      "category": "경제"
-    },
-    {
-      "title": "새도약기금, 대부업체 연체채권 더 비싸게 산다…참여 확대",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224082900002",
-      "category": "경제"
-    },
-    {
-      "title": "진도군, 30일 '송가인'과 함께하는 연말 특별공연",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224096500054",
-      "category": "문화"
-    },
-    {
-      "title": "中도 美와 무역휴전 6개월 연장 확인…\"안정적 무역관계 추진\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224094800083",
-      "category": "국제"
-    },
-    {
-      "title": "정점식, 민주당에 \"여야 합의로 '曺 탄핵안' 철회하자\" 제안",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224075500001",
-      "category": "정치"
-    },
-    {
-      "title": "국힘 \"공공기관 지방이전 기준 '고무줄'…전면 백지화해야\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224092300001",
-      "category": "정치"
-    },
-    {
-      "title": "[쇼츠] 성탄 트리·타이어 '활활'…헤즈볼라 반정부 시위 격화",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224083700704",
-      "category": "국제"
-    },
-    {
-      "title": "간절곶 밤하늘이 미술관으로…1천800대 드론이 만드는 세계명화",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224091200057",
-      "category": "문화"
-    },
-    {
-      "title": "[쇼츠] \"설명 말고 들으러 와라\"…탄핵 규탄 대학생들의 외침",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224083500704",
-      "category": "정치"
-    },
-    {
-      "title": "중기부, 중소벤처기업 금융지원상 시상식…금융지원 유공자 포상",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224057600030",
-      "category": "경제"
-    },
-    {
-      "title": "[속보] 中 \"美와 무역휴전 내년 7월까지 6개월 연장 합의\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224091400083",
-      "category": "국제"
-    },
-    {
-      "title": "\"아차산서 정미년 첫 일출 감상을\"…광진구 새해맞이 행사",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224087600004",
-      "category": "문화"
-    },
-    {
-      "title": "팬스타, 내년 부산 출발 전세 크루즈에 8만6천t급 선박 투입",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224085800051",
-      "category": "문화"
-    },
-    {
-      "title": "성동구청 1층에 '기부 키오스크'…1천원부터 카드·간편결제",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224087000004",
-      "category": "문화"
-    },
-    {
-      "title": "[부고] 이근우(대한경제신문 기자)씨 모친상",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224083300505",
-      "category": "문화"
-    },
-    {
-      "title": "'사형선고' 방글라 전 총리, 26일 육로 귀국 계획…충돌 우려",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224085000084",
-      "category": "국제"
-    },
-    {
-      "title": "김상욱 울산시장 성매매 의혹 '혐의없음'…경찰, 불송치 결정",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224085700057",
-      "category": "정치"
-    },
-    {
-      "title": "'지방이전시 34개 기관 내줄 위기' 서울 중구…\"이전계획 반대\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224086900004",
-      "category": "문화"
-    },
-    {
-      "title": "\"주 80시간 근무·휴가도 무시\"…스페이스X, 직원 사망에 피소",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224085500075",
-      "category": "국제"
-    },
-    {
-      "title": "진보단체 \"曺 대법원장 탄핵으로 사법부 내란방조 책임 물어야\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224085600004",
-      "category": "정치"
-    },
-    {
-      "title": "中, 창업 지원·관광객 유치에도 'AI시대 화폐' 토큰 활용",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224083200089",
-      "category": "국제"
-    },
-    {
-      "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
+      "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
       "category": "국제"
     },
     {
-      "title": "보건연구원, 국내 개발 메르스 치료항체 2029년 임상시험 목표",
+      "title": "\"美대선 주자 선호도는…공화 밴스 1위, 민주 해리스 선두\"",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224082700530",
-      "category": "사회"
-    },
-    {
-      "title": "신세계면세점, 뷰티 플랫폼 '화해'와 K뷰티 기획전",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224079200030",
-      "category": "문화"
-    },
-    {
-      "title": "작년 日노동생산성, 한국에 밀린 OECD 31위…역대 최저",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224081900073",
+      "url": "https://www.yna.co.kr/view/AKR20261225003200071",
       "category": "국제"
     },
     {
-      "title": "與탄핵소추단 \"법관 증인, 재판은 되고 헌재는 안되나\"…여론전",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224077200001",
-      "category": "정치"
-    },
-    {
-      "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+      "title": "Why talk of US military action against Cuba is growing",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
-      "category": "경제"
-    },
-    {
-      "title": "경남은행장 \"통합 검토, 현실적 대안 중 하나\"…노조 \"퇴진운동\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224080000052",
-      "category": "경제"
-    },
-    {
-      "title": "\"경기교육청, 수요부족에도 300억 고교생 운전면허 지원사업 강행\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224076600001",
-      "category": "정치"
-    },
-    {
-      "title": "[영상] '曺탄핵 규탄' 대학생들 국회 앞 집결…전남대도 \"탄핵 반대\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224080700704",
-      "category": "정치"
-    },
-    {
-      "title": "與, 29일 일몰법 일괄처리 추진…'전면 필버' 국힘, 대응수위 주목",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224078800001",
-      "category": "정치"
-    },
-    {
-      "title": "中 \"중국 생성형AI 사용자 7.1억명…숏폼드라마 시청자 7.7억명\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224080500083",
+      "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
       "category": "국제"
     },
     {
-      "title": "Clint Eastwood: The Man with No Name who became a giant of American cinema",
+      "title": "뉴욕증시, 일제히 상승 마감…'산타랠리' 기대감(종합)",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225004151072",
+      "category": "경제"
+    },
+    {
+      "title": "쿠바 준군사조직만 100만에 드론까지…\"美 본토 역공 위협도\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225003500087",
+      "category": "국제"
+    },
+    {
+      "title": "Demand for cash jumps in Canada after cyber-attack warning",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss",
-      "category": "문화"
-    },
-    {
-      "title": "선거 관련 SNS에 '좋아요' 42번 누른 공무원…감사원, 주의 요구",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261223163200001",
-      "category": "정치"
-    },
-    {
-      "title": "고금리·불경기에…개인사업자 대출 연체율 첫 1% 돌파",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224060100002",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
       "category": "경제"
     },
     {
-      "title": "프랜차이즈 점포당 매출 330만원 줄었다…5년 만에 감소",
+      "title": "'에볼라 신음' 민주콩고, 수도에선 홍수로 115명 사망",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224064500002",
-      "category": "경제"
-    },
-    {
-      "title": "제주 서귀포 특별재난지역 3곳 세금 납부 최대 2년 연장",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224063800002",
-      "category": "경제"
-    },
-    {
-      "title": "관광공사, 2029년까지 방한객 수도권·지역 방문 비중 5대5 목표",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224032500030",
-      "category": "문화"
-    },
-    {
-      "title": "수도권 청년 1인가구의 현실…10명 중 1명 최저주거기준 미달",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224068200002",
-      "category": "문화"
-    },
-    {
-      "title": "자산 불평등 요인 94%가 부동산…청년도 '자가 보유' 격차 뚜렷",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224078500002",
-      "category": "경제"
-    },
-    {
-      "title": "日 '독도 억지' 나흘 만에…軍, 독도 방어훈련 실시",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224080200504",
-      "category": "정치"
-    },
-    {
-      "title": "韓총리 \"드론산업 경쟁력 강화…표준 정립·사이버보안 인증\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224076800001",
-      "category": "정치"
-    },
-    {
-      "title": "美 사형집행 생존자 양팔에 큰 손상…\"손 쓰기 다시 배우는 중\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224076300009",
+      "url": "https://www.yna.co.kr/view/AKR20261225004400099",
       "category": "국제"
     },
     {
-      "title": "출구 못 찾는 與…'대학생엔 거듭 대화 손짓·曺엔 강경'만 반복",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224072200001",
-      "category": "정치"
-    },
-    {
-      "title": "국고채 금리 대체로 상승…3년물 장중 연 3.469%",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224077600008",
-      "category": "경제"
-    },
-    {
-      "title": "화순전남대병원, 상급종합병원 재지정 최종 탈락(종합)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224035851054",
-      "category": "사회"
-    },
-    {
-      "title": "제주 국회의원 3명 \"공공기관 단 1곳 배정 받아들일 수 없어\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224078100056",
-      "category": "정치"
-    },
-    {
-      "title": "혁신형 제약기업 10개사 신규 인증…개편기준 첫 적용",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224074600530",
-      "category": "사회"
-    },
-    {
-      "title": "'흉기 들고 中대사관 침입' 전 자위대 장교, 1심서 집행유예 4년",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224077000073",
-      "category": "국제"
-    },
-    {
-      "title": "[인사] KBS아트비전",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224078300005",
-      "category": "문화"
-    },
-    {
-      "title": "\"헌재, 曺탄핵 기각해야\" 56%…한은 지방이전 '반대' 47% [NBS]",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224073200001",
-      "category": "정치"
-    },
-    {
-      "title": "토스뱅크 결식아동 식사지원 캠페인에 10만명 참여",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224071700371",
-      "category": "경제"
-    },
-    {
-      "title": "[동포의 창] 고려인글로벌네트워크·코나아이, 동포 금융·생활 편의 협력",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224075100371",
-      "category": "경제"
-    },
-    {
-      "title": "재산분할소송 끝낸 최태원…이제 AI 위기론·새 성장모델 시험대(종합)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224056251003",
+      "title": "Couple told to move caravan parked outside their flood-wrecked home",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c64ggv8gkwxzo?at_medium=RSS&at_campaign=rss",
       "category": "과학기술"
     },
     {
-      "title": "울산시의회 국힘·무소속 의원들 \"핵심 공기업 이전 빠져\"",
+      "title": "美, 저강도 군사훈련 2건서 '동맹국' 캐나다 배제",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224075900057",
-      "category": "정치"
-    },
-    {
-      "title": "강원 고유가 피해지원금 집행 우수…특교세 13억5천만원",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224076000062",
-      "category": "경제"
-    },
-    {
-      "title": "라이칭더 대만 총통 \"3군 전력과 국방 자원 통합 필요\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224074500009",
+      "url": "https://www.yna.co.kr/view/AKR20261225003400072",
       "category": "국제"
     },
     {
-      "title": "[인사] 농협중앙회·NH농협은행 전남광주본부",
+      "title": "美 \"한미외교장관, 동맹현대화·日과 3자협력·北비핵화 논의\"",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224071500054",
-      "category": "경제"
-    },
-    {
-      "title": "[경제스냅] 토스뱅크 \"K-패스 체크카드, 출시 10개월만에 고객 100만명\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224075600002",
-      "category": "경제"
-    },
-    {
-      "title": "은행연합회 해킹에 5만9천명 정보 유출…주민번호 포함(종합)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224070551002",
-      "category": "경제"
-    },
-    {
-      "title": "[영상] 흙더미로 도로 막고 불태우고…격화하는 헤즈볼라 반정부 시위",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224074200704",
+      "url": "https://www.yna.co.kr/view/AKR20261225003100071",
       "category": "국제"
     },
     {
-      "title": "여수시, 율촌지구 내년 도시개발구역 지정…2천740세대 조성",
+      "title": "트럼프 \"칩 수출통제법안에 거부권 행사 안 하고 서명할 것\"",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224071400054",
-      "category": "경제"
+      "url": "https://www.yna.co.kr/view/AKR20261225003600071",
+      "category": "국제"
     },
     {
-      "title": "창원시, 일자리 창출·고용안정 기여 3개사 선정…인센티브 제공",
+      "title": "WHO 전문가들 \"중국 메르스, 카자흐 낙타 바이러스와 유전적 유사\"",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224073800052",
-      "category": "경제"
+      "url": "https://www.yna.co.kr/view/AKR20261225003000099",
+      "category": "국제"
     },
     {
-      "title": "배현진, 징계 무효 판결에 \"장동혁 지도부 일괄 사퇴하라\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224072800001",
-      "category": "정치"
-    },
-    {
-      "title": "코스피, 성탄연휴 앞두고 1%안팎 강세…코스닥는 약세 전환",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224074000008",
-      "category": "경제"
-    },
-    {
-      "title": "GS건설, 자이 서체 '자이산스_결' 공개…\"건축·삶의 결 형상화\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224070300003",
-      "category": "경제"
-    },
-    {
-      "title": "In Pictures: Final and biggest supermoon of 2026 brightens night sky around the world",
+      "title": "'It's so nice to see them smile' - the staff making Christmas special for children in hospital",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo?at_medium=RSS&at_campaign=rss",
-      "category": "과학기술"
+      "url": "https://www.bbc.co.uk/news/articles/c3grry28wkkzo?at_medium=RSS&at_campaign=rss",
+      "category": "사회"
     },
     {
-      "title": "오산시, 내년 상반기 공공일자리 사업 참여자 123명 모집",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224072100061",
-      "category": "경제"
-    },
-    {
-      "title": "남해사랑상품권 '화전', 내년 할인율 높이고 구매 한도 확대",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224073500052",
-      "category": "문화"
-    },
-    {
-      "title": "DL이앤씨, 안전·플랜트 신규 임원 인사…안전감독원으로 격상",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224071200003",
-      "category": "경제"
-    },
-    {
-      "title": "[웹툰소식] 리디, 하루 거래액 약 59억원 달성…역대 최대",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224072900005",
-      "category": "문화"
-    },
-    {
-      "title": "양산시, 시정소식지 '양산시보' 내년부터 온라인 전환 발행",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224070000052",
-      "category": "문화"
-    },
-    {
-      "title": "고양시 특별정비구역 물량 1기 신도시 중 최다 확보",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224070200060",
-      "category": "경제"
-    },
-    {
-      "title": "조희대측 \"재판관 기피신청 보류…직무정지 가처분은 추후 결론\"(종합)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224056951004",
-      "category": "정치"
-    },
-    {
-      "title": "IBK기업은행, 포용금융 최고책임자에 유일광 전무",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224073000002",
-      "category": "경제"
-    },
-    {
-      "title": "'가짜 수산업자 금품수수' 박영수 벌금형 확정…특검 사퇴 5년만(종합)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224062351004",
-      "category": "정치"
-    },
-    {
-      "title": "잇따르는 국립공원 내 불법 패러글라이딩에 안전사고 우려",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224051200055",
-      "category": "문화"
-    },
-    {
-      "title": "[가요소식] 아홉, 2월 일본서 첫 현지 팬 미팅",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224071000005",
-      "category": "문화"
-    },
-    {
-      "title": "올해 보신각 타종인사는…1만시간 봉사자·배우 김민 씨",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224042700004",
-      "category": "문화"
-    },
-    {
-      "title": "문화예술로 만드는 외로움 없는 서울…복지-문화재단 협약",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224045500004",
-      "category": "문화"
-    },
-    {
-      "title": "서울 도심 곳곳 크리스마스 축제…대형트리·빛초롱·산타마을",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224055500004",
-      "category": "문화"
-    },
-    {
-      "title": "\"美 해상봉쇄에 이란 원유수출 '제로' 수준\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224067500009",
-      "category": "국제"
-    },
-    {
-      "title": "다카이치 '불통' 도마에도…자민당, 총리 국회출석 축소 추진",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224068700073",
-      "category": "국제"
-    },
-    {
-      "title": "은행연합회 해킹사고…대출모집인 5만9천명 정보 유출",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224070500002",
-      "category": "경제"
-    },
-    {
-      "title": "몰디브, 72년 지켜온 사형집행 유예 폐기…야권 반대에도 강행",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224065800009",
-      "category": "국제"
-    },
-    {
-      "title": "[방송소식] MBC 특집 다큐 '드라마에 진심입니다' 25일 방송",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224063500005",
-      "category": "문화"
-    },
-    {
-      "title": "대구·경북 소비심리 위축…경기·취업 전망 나빠져",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224065600053",
-      "category": "경제"
-    },
-    {
-      "title": "'안전장치 강화' 클로드 수학풀이 거부에 \"연구 검열\" 불만도",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224066800075",
-      "category": "국제"
-    },
-    {
-      "title": "아이브, 내년 7월 도쿄 국립경기장 입성…데뷔 5년 7개월만",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224066200005",
-      "category": "문화"
-    },
-    {
-      "title": "춘천 수열클러스터에 3조9천억원 규모 데이터센터 조성 추진",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224066500062",
-      "category": "경제"
-    },
-    {
-      "title": "영월 단종길·고성 힐링뷰 평화의 길, 대한민국 관광도로 선정",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224065400062",
-      "category": "문화"
-    },
-    {
-      "title": "광주상의·경총 신년회 따로따로…상의회장 선거 세대결 '관심'",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224058600054",
-      "category": "경제"
-    },
-    {
-      "title": "부산 시민단체 \"산은 왜 서울에…국책은행 이전 힘 모아야\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224063000051",
-      "category": "경제"
-    },
-    {
-      "title": "크리스마스 선물값 차액 다툰 日연인…법원 지급 판결 확정",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224059800009",
-      "category": "국제"
-    },
-    {
-      "title": "Farage taxes not being investigated by HMRC, Reform UK says",
+      "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cm1ddpgq4vn1o?at_medium=RSS&at_campaign=rss",
-      "category": "정치"
-    },
-    {
-      "title": "대학가 '曺탄핵 찬성' 목소리도…견해 달라도 함께 토론·표결",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224060700004",
-      "category": "정치"
-    },
-    {
-      "title": "\"서해 낙조 보러오세요\"…인천 을왕리서 해넘이 축제 개최",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224065100065",
-      "category": "문화"
-    },
-    {
-      "title": "중국서 \"美반도체법은 AI 신냉전\" 비판…美동맹국 선택도 주목",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224062400089",
+      "url": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss",
       "category": "국제"
     },
     {
-      "title": "與김의겸, 대학생 집회에 \"조희대는 핑계…'與싫다' 정서가 계기\"",
+      "title": "AI 쓰는 개미들 거래빈도 50배↑…월가 온라인 증권사 배불리나",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224061900001",
-      "category": "정치"
-    },
-    {
-      "title": "하나증권, 정영균·박재현 '투톱' 각자대표 체제로 조직개편",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224064000008",
-      "category": "경제"
-    },
-    {
-      "title": "디즈니+ \"'재혼 황후', 전 세계서 가장 많이 본 로컬 콘텐츠\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224043200005",
-      "category": "문화"
-    },
-    {
-      "title": "영등포구, 내년부터 대림1동 보건분소서 대사증후군 출장 검진",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224064700004",
-      "category": "사회"
-    },
-    {
-      "title": "개혁신당, '曺파면저지' 1호 당론…\"전남대, 마지막 기회준것\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224061300001",
-      "category": "정치"
-    },
-    {
-      "title": "구로구 10번째 청소년시설 '구로2동 신암청소년센터' 문열어",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224064600004",
-      "category": "문화"
-    },
-    {
-      "title": "제주 첫 상급종합병원 지정에 제주도 \"원정진료 부담 줄이겠다\"(종합)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224036751056",
-      "category": "사회"
-    },
-    {
-      "title": "강동아트센터서 크리스마스 가족음악극·29일 백건우 송년음악회",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224062600004",
-      "category": "문화"
-    },
-    {
-      "title": "풍성한 공연과 체험…전주시 노송광장서 31일 '2026 제야축제'",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224058000055",
-      "category": "문화"
-    },
-    {
-      "title": "쌍용전력, 부산 강서구 미음산단 100억원 투자 생산시설 구축",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224054300051",
-      "category": "경제"
-    },
-    {
-      "title": "내일 성탄절…전국 성당·교회서 아기 예수 탄생 기려",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224060600005",
-      "category": "문화"
-    },
-    {
-      "title": "[인사] KBS",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224061100005",
-      "category": "문화"
-    },
-    {
-      "title": "KB·한화·삼성·유진증권, 토큰증권 사업 협력 MOU",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224059900008",
-      "category": "경제"
-    },
-    {
-      "title": "대원·일동제약, 위산분비 억제제 신약 '파도프라잔' 허가 신청",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224053100017",
-      "category": "사회"
-    },
-    {
-      "title": "일러스트레이터 최고심, 사랑의열매에 2천만원 상당 기부",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224047400371",
-      "category": "문화"
-    },
-    {
-      "title": "양천구 '오목교중앙시장 고객지원센터' 개관",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224059200004",
-      "category": "문화"
-    },
-    {
-      "title": "젊은 서점인들 만난 강유정 \"지역서점은 소중한 문화공간\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224024500005",
-      "category": "문화"
-    },
-    {
-      "title": "해운대백병원 개원 후 첫 상급종합병원 지정…고신대병원 탈락",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224054400051",
-      "category": "사회"
-    },
-    {
-      "title": "율곡·신사임당 화폐영정 그린 고 이종상 화백 작품, 서산으로",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224057700063",
-      "category": "문화"
-    },
-    {
-      "title": "방미통위 \"中·베트남 OTT 시장, 현지 사업자와 협력 진출해야\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224055900017",
-      "category": "문화"
-    },
-    {
-      "title": "[신종근의 K-리큐르 이야기] 검은 쌀이 빚은 보랏빛 술, 흑미주",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224046600371",
-      "category": "문화"
-    },
-    {
-      "title": "美, 성탄절 앞두고 폭설·폭우로 교통대란…항공편 7천편 지연",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224051100009",
+      "url": "https://www.yna.co.kr/view/AKR20261225002200072",
       "category": "국제"
     },
     {
-      "title": "에이티즈, 올해 멜론서 7천582만회 재생…작년보다 2.6배 ↑",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224053400005",
-      "category": "문화"
-    },
-    {
-      "title": "[게시판] 조원복 KCGI자산운용 대표, '사람 살리는 금융' 캠페인 동참",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224056400008",
-      "category": "경제"
-    },
-    {
-      "title": "산사태·지반침하 막는 말뚝 연구…홍원표 중앙대 명예교수 별세",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224053700505",
-      "category": "경제"
-    },
-    {
-      "title": "[경제스냅] 예보, 대화형 인공지능 서비스 '예솜AI' 선보여",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224056000002",
-      "category": "경제"
-    },
-    {
-      "title": "금보원, AI 해킹 대응 '수준진단 프레임워크' 고도화",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224054000002",
-      "category": "경제"
-    },
-    {
-      "title": "하동군, 천연기념물 송림 보호 위해 일부 구역 3년간 휴식년제",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224055600052",
-      "category": "문화"
-    },
-    {
-      "title": "[게시판] 토스증권, 금융보안원 해킹방어 대회 상금 전액 아동시설에 기부",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224055800008",
-      "category": "경제"
-    },
-    {
-      "title": "경남도, 투명한 재개발·재건축 '도시정비사업 표준정관' 제정",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224054100052",
-      "category": "경제"
-    },
-    {
-      "title": "배현진 '국민의힘 당원권 정지' 징계 무효소송 승소",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224055300004",
-      "category": "정치"
-    },
-    {
-      "title": "스트레이 키즈·아이들, 美 CNN 새해 전야 특집 방송 출연",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224051800005",
-      "category": "문화"
-    },
-    {
-      "title": "러시아 공습으로 파손된 키이우 오페라극장서 성탄 발레 초연",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224050200009",
-      "category": "국제"
-    },
-    {
-      "title": "금투협, 내년 상반기 채권·CP 최종호가 보고사 선정",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224053200008",
-      "category": "경제"
-    },
-    {
-      "title": "충북 12월 소비자심리지수 102.0…석달 연속 하락",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224052500064",
-      "category": "경제"
-    },
-    {
-      "title": "한병도, '일몰법 연내 처리 비상'에 \"모든 피해 책임은 국힘에\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224051000001",
-      "category": "정치"
-    },
-    {
-      "title": "단국대병원, 상급종합병원 6회 연속 지정…충남 유일",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224052800063",
-      "category": "사회"
-    },
-    {
-      "title": "'외유성 출장 의혹' 노태악 전 선관위원장, 피의자 조사 출석(종합)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224037951004",
-      "category": "정치"
-    },
-    {
-      "title": "\"정치적 문제 서적 몰래 읽어\"…中고위간부 줄줄이 숙청",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224049000083",
-      "category": "국제"
-    },
-    {
-      "title": "연말연시 강추위에 한랭질환 주의보…\"저체온증·동상 주의\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224046000530",
-      "category": "사회"
-    },
-    {
-      "title": "스튜디오 톰보이, 성수에 첫 단독 매장…\"패션·문화 복합공간\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224048300030",
-      "category": "문화"
-    },
-    {
-      "title": "[속보] 조희대 측 \"대법원장 직무정지 가처분은 추후 결론\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224052000004",
-      "category": "정치"
-    },
-    {
-      "title": "[속보] 조희대 측 \"탄핵심판 재판관 기피 신청 잠정 보류\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224051900004",
-      "category": "정치"
-    },
-    {
-      "title": "홍익표, '이산가족 상봉에 역할' 스틸 美대사에 \"깊이 공감\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224050300504",
-      "category": "정치"
-    },
-    {
-      "title": "안양 관내 경부선 7.5㎞ 구간 지하화 가시권…국가계획에 반영",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224047300061",
-      "category": "경제"
-    },
-    {
-      "title": "[經濟小史] 무역 질서의 '갑질' 시대",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261223126000546",
-      "category": "경제"
-    },
-    {
-      "title": "서울시 \"올해 3만1천188호 착공…성탄절까지 3만호 약속 지켜\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261223167300004",
-      "category": "경제"
-    },
-    {
-      "title": "창동역·청량리전통시장·고속터미널역 등 지구단위계획구역 지정",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224040000004",
-      "category": "경제"
-    },
-    {
-      "title": "해외 법원서 국세채권 380억원 확보한 국세청 직원들 포상",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224047700002",
-      "category": "경제"
-    },
-    {
-      "title": "부탄 판매부과금 면제 내년 2월까지 연장…\"물가부담 완화\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224043800002",
-      "category": "경제"
-    },
-    {
-      "title": "내년 개인투자용 국채 3조원 이상 발행…1월 2천800억원",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224035600002",
-      "category": "경제"
-    },
-    {
-      "title": "'잠자는 카드포인트' 지역상품권으로…올해 금융위人상 1등",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224037800002",
-      "category": "경제"
-    },
-    {
-      "title": "성북구, 길음2동주민센터 청사에 청소년놀터 '모락' 개관",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224050000004",
-      "category": "문화"
-    },
-    {
-      "title": "다카이치표 재정에 커지는 국채부담…日정부, 개인투자자에 손짓",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224047000073",
-      "category": "국제"
-    },
-    {
-      "title": "與친문 윤건영 \"曺탄핵, 당 책임…대표 개인에 책임물을 것 아냐\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224047800001",
-      "category": "정치"
-    },
-    {
-      "title": "김제시, 전북 투자유치 우수기관 첫 최우수상…\"적극행정 결실\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224049200055",
-      "category": "경제"
-    },
-    {
-      "title": "[인사] 하나증권",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224049500008",
-      "category": "경제"
-    },
-    {
-      "title": "日기상청 \"아이폰 날씨 앱 무허가 업무 해당\"…애플, 허가 추진",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224044100009",
-      "category": "국제"
-    },
-    {
-      "title": "호남권생물자원관, 섬·연안 자원 조사·발굴 전문가 모집",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224046500054",
-      "category": "경제"
-    },
-    {
-      "title": "동해시, 송정중앙로 옥외광고물 정비 시범구역 지정…경관 개선",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224048400062",
-      "category": "경제"
-    },
-    {
-      "title": "화순전남대병원 상급종합병원 최종 탈락, 암 특화 재편 예상",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224035800054",
-      "category": "사회"
-    },
-    {
-      "title": "트럼프 \"러·우크라, 성탄 휴전 충실한 이행 토대로 종전하길\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224045600071",
-      "category": "국제"
-    },
-    {
-      "title": "신한은행, 배우 장나라와 연말 '유기동물 사랑 나눔' 행사",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224048200002",
-      "category": "경제"
-    },
-    {
-      "title": "10살 아들의 영웅 40대 아빠, 장기기증으로 5명에게 새 삶",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224047500530",
-      "category": "사회"
-    },
-    {
-      "title": "코스피, 미중휴전 연장에 상승 출발…장중 상승 탄력 둔화(종합)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224032751008",
-      "category": "경제"
-    },
-    {
-      "title": "MLB, 미국 의회에 보낸 서한에서 \"7년간 적자 운영\" 주장",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224044500007",
-      "category": "국제"
-    },
-    {
-      "title": "\"터치 한 번으로 나눔을\"…강서구청 청사에 '기부 키오스크'",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224045700004",
-      "category": "문화"
-    },
-    {
-      "title": "\"러시아, 내년 유럽 상대 하이브리드전 강화…암살까지 계획\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224036600009",
-      "category": "국제"
-    },
-    {
-      "title": "순천향대천안병원, 상급종합병원 재진입…\"중증의료 중심으로\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224041500063",
-      "category": "사회"
-    },
-    {
-      "title": "한국도미노피자, 세브란스병원·삼성서울병원에 1억원씩 기부",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224042900030",
-      "category": "사회"
-    },
-    {
-      "title": "ETF분배금 지급일 단축 잇따라…한투운용도 \"T+2→T+1'",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224037300008",
-      "category": "경제"
-    },
-    {
-      "title": "저항성고혈압 대체치료제 발굴 등 '국가연구개발 우수성과' 선정",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224038100530",
-      "category": "사회"
-    },
-    {
-      "title": "[특징주] 대규모 계약 등에 방산주 강세",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224041600008",
-      "category": "경제"
-    },
-    {
-      "title": "속초시, 고유가 피해지원금 평가 '가' 등급…특교세 1억5천만원",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224041800062",
-      "category": "경제"
-    },
-    {
-      "title": "장동혁 \"학생들 열망으로 독재 둑 터져…국민이 이어받아야\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224039700001",
-      "category": "정치"
-    },
-    {
-      "title": "[게시판] 비레디, 육군 32사단에 1억3천만원 상당 화장품 기부",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224033400030",
-      "category": "정치"
-    },
-    {
-      "title": "강릉시, 겨울철 야간 관광 콘텐츠 2종 내년 1∼2월 운영 중단",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224039800062",
-      "category": "문화"
-    },
-    {
-      "title": "군산시, K-관광섬 '갑오징어 섬밥상' 개발…지역 특화 메뉴",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224029700055",
-      "category": "문화"
-    },
-    {
-      "title": "현대백화점, 해외패션 FW 시즌오프 행사…\"최대 50% 할인\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224032800030",
-      "category": "문화"
-    },
-    {
-      "title": "'설악산 설경부터 동해까지'…켄싱턴, 강원권 통합 패키지 출시",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224037700030",
-      "category": "문화"
-    },
-    {
-      "title": "[게시판] 예탁원 KSD나눔재단, 특성화고에 2억8천만원 지원",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224038500008",
-      "category": "경제"
-    },
-    {
-      "title": "강릉시, 고유가 피해지원금 집행 성과 우수…특교세 1억원 확보",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224039300062",
-      "category": "경제"
-    },
-    {
-      "title": "[특징주] AI 솔루션 기업 제논, 코스닥 입성 첫날 장 초반 160% 상승",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224038600008",
-      "category": "경제"
-    },
-    {
-      "title": "강릉시, 해맞이 기간 정동삼거리∼정동교 도로 임시 개통",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224038000062",
-      "category": "문화"
-    },
-    {
-      "title": "[방송소식] '무한도전 런 인 두바이' 오늘 첫 방송",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224034000005",
-      "category": "문화"
-    },
-    {
-      "title": "[경제스냅] 인피닛블록, 디지털금융 발전 기여로 서울시장 표창",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224034400002",
-      "category": "경제"
-    },
-    {
-      "title": "원주시, 치매 어르신 재산관리 지원…경제적 학대 예방",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224036800062",
-      "category": "사회"
-    },
-    {
-      "title": "동아대, 27일 대법원장 탄핵소추 관련 학생총회 소집",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224036300051",
-      "category": "정치"
-    },
-    {
-      "title": "[특징주] 삼전·닉스, 트럼프 반도체 수출통제 제동에 장초반 강세",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224035900008",
-      "category": "경제"
-    },
-    {
-      "title": "李대통령, 신년 연하장 발송…\"한겨울 추위에도 봄은 자란다\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224035000001",
-      "category": "정치"
-    },
-    {
-      "title": "생명체의 수면·10억년전 암석…과학의 수수께기를 풀다",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224033800005",
-      "category": "문화"
-    },
-    {
-      "title": "[바이오스냅] GC녹십자, 연말 이웃돕기 성금 2억원 기탁",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224033100017",
-      "category": "사회"
-    },
-    {
-      "title": "오세훈, 대법원장 탄핵규탄 대학생들에 \"'헌정 수호 세대' 탄생\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224033200004",
-      "category": "정치"
-    },
-    {
-      "title": "충남 낙조명소 잇는 355.8㎞ '서해안 명품가도' 조성 추진",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224030100063",
-      "category": "문화"
-    },
-    {
-      "title": "김해시, 공개공지 설치 가이드라인 마련…시민 휴식공간 확충",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224032000052",
-      "category": "문화"
-    },
-    {
-      "title": "코스피, 개장초 1% 상승 출발…코스닥도 강세",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224032700008",
-      "category": "경제"
-    },
-    {
-      "title": "세븐일레븐, 하정우 협업 와인 2종 전국 매장서 판매",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224025700030",
-      "category": "문화"
-    },
-    {
-      "title": "119 영상통화로 심폐소생술…쓰러진 배달기사 심장 다시 뛰었다",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224031500063",
-      "category": "사회"
-    },
-    {
-      "title": "韓총리 \"필버 존중하나 민생 우선\"…국회에 '일몰법 연장' 촉구",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224028800001",
-      "category": "정치"
-    },
-    {
-      "title": "[코스닥] 6.03p(0.81%) 오른 746.56(개장)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224031300008",
-      "category": "경제"
-    },
-    {
-      "title": "[코스피] 69.88p(1.34%) 오른 5,293.32(개장)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224031400008",
-      "category": "경제"
-    },
-    {
-      "title": "[천안소식] 천안흥타령춤축제, 충남 '1시군 1품 축제' 평가 1위",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224026800063",
-      "category": "문화"
-    },
-    {
-      "title": "아프리카 약탈 유산이 AI에선 '구입품'…\"박물관 기록 그대로\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261223138400371",
-      "category": "문화"
-    },
-    {
-      "title": "지진 흔적 담은 경주 봉길리 슈도타킬라이트, 천연기념물로 지정",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261223183100005",
-      "category": "문화"
-    },
-    {
-      "title": "현존 최대 불감 '구례 천은사 금동불감' 국보 됐다",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261223181500005",
-      "category": "문화"
-    },
-    {
-      "title": "美법원, 소말리아 난민 4천400명 추방 1월8일까지 일시 제동",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224027400009",
-      "category": "국제"
-    },
-    {
-      "title": "올해 11월까지 방한객 2천115만명…10개월 연속 동월 최대",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224026200030",
-      "category": "문화"
-    },
-    {
-      "title": "[게시판] 한화자산운용, 자립준비청년 대상 금융교육",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224027300008",
-      "category": "경제"
-    },
-    {
-      "title": "'탄핵규탄' 결의 대학 20곳으로 늘어…30여곳 학생총회 예고",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224027700004",
-      "category": "정치"
-    },
-    {
-      "title": "[동포의 창] 고려인 역사박물관, 우즈베키스탄서 내년 초 착공",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224026700371",
-      "category": "문화"
-    },
-    {
-      "title": "日언론, 韓대학생 대법원장 탄핵 반대 시위 주목",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224025600073",
-      "category": "국제"
-    },
-    {
-      "title": "키움증권 \"롯데칠성 올해 실적 부진…내년 두자릿수 성장 기대\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224026900008",
-      "category": "경제"
-    },
-    {
-      "title": "여수 순국장병 공동묘지, 국가관리묘역 지정…전남광주 첫 사례",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224026600504",
-      "category": "정치"
-    },
-    {
-      "title": "임웅순, 美 루비오와 취임 후 첫 통화…다음 달 방미",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224026100504",
-      "category": "정치"
-    },
-    {
-      "title": "[바이오스냅] 삼성바이오에피스, 노사문화대상 장관상 수상",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224024200017",
-      "category": "사회"
-    },
-    {
-      "title": "신한증권 \"LX인터내셔널, 실적 눈높이 낮아져\"…목표가↓",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224024400008",
-      "category": "경제"
-    },
-    {
-      "title": "'지옥에서 온 판사' 시즌2 나온다…박신혜·김건우 주연",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224024900005",
-      "category": "문화"
-    },
-    {
-      "title": "[게시판] 2026년 '자랑스러운 기품원人'에 김창영 수석연구원",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224023600504",
-      "category": "정치"
-    },
-    {
-      "title": "대신증권 \"비에이치, 2027년 로봇 사업 본격화로 재평가 기대\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224023900008",
-      "category": "경제"
-    },
-    {
-      "title": "하나증권 \"보험사 해약환급금준비금 제도개선시 배당확대 기대\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224022600008",
-      "category": "경제"
-    },
-    {
-      "title": "관악구 민선9기 공약실천계획안…'관악산 하늘숲길' 등 추진",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224023000004",
-      "category": "문화"
-    },
-    {
-      "title": "\"사라져버린 독도박물관\"…트립닷컴 일본어 페이지 살펴보니",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261223105500371",
-      "category": "문화"
-    },
-    {
-      "title": "트럼프 \"美군사보호 받으려면 美제품 사라\"…노골적 동맹 압박",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224020800071",
-      "category": "국제"
-    },
-    {
-      "title": "IBK증권 \"티앤엘, 역대 최대실적 전망…계단식 성장의 정석\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224021600008",
-      "category": "경제"
-    },
-    {
-      "title": "SK하이닉스, AI·반도체펀드에 13.4조…산업 전반 중장기 투자(종합)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224018051003",
-      "category": "경제"
-    },
-    {
-      "title": "SK증권 \"로킷헬스케어, 내년부터 수익성 개선 본격 확인\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224021500008",
-      "category": "경제"
-    },
-    {
-      "title": "金, 曺측 '대법관 증인채택 반대'에 \"'어떻게 감히'식 접근…오만\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224021200001",
-      "category": "정치"
-    },
-    {
-      "title": "[마켓뷰] 미중 무역휴전 연장·美기술주 강세…코스피 상승 이어갈까",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224021100008",
-      "category": "경제"
-    },
-    {
-      "title": "우크라·러시아, 48시간 성탄 휴전 돌입…새해에도 휴전",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224019300009",
-      "category": "국제"
-    },
-    {
-      "title": "美디지털경제 전문가 \"한국 '무료AI' 실험, 미국에 보내는 경고\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224018500072",
-      "category": "국제"
-    },
-    {
-      "title": "부산시, 해외 유입 감염병 의심환자·입국자 감시 강화",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224019100051",
-      "category": "사회"
-    },
-    {
-      "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
+      "title": "Belgium's king uses Christmas message to call for end to political crisis",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
       "category": "국제"
     },
     {
-      "title": "'공장 없어도 내 약 품질은 내가 검사'…'MAH' 제도 첫걸음",
+      "title": "러, 일본인 15명 등 16명 무기한 입국금지…대러 제재 맞대응",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261222151000017",
-      "category": "사회"
-    },
-    {
-      "title": "국힘 송언석, '한국은행 지방 이전 방지법' 발의",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261223173900001",
-      "category": "정치"
-    },
-    {
-      "title": "'스위니토드' 강필석 \"과함 덜어내…담백하게 뼈대만 남겨 연기\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261223165000005",
-      "category": "문화"
-    },
-    {
-      "title": "[신간] 쐐기문자 해독해 집대성…'아시리아 세계 최초의 제국'",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261223171200005",
-      "category": "문화"
-    },
-    {
-      "title": "해외 온라인 백과사전까지…반크, '한지' 오기 바로잡기 확대",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261223180100371",
-      "category": "문화"
-    },
-    {
-      "title": "코이카 사업전략본부장 재공모…오현주체제 마지막 퍼즐 맞추나",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224003500371",
+      "url": "https://www.yna.co.kr/view/AKR20261225001900108",
       "category": "국제"
     },
     {
-      "title": "부산시, 중구 광복로에 웰컴센터 열고 외국인 관광객 맞이",
+      "title": "메타 AI안경 네덜란드서 판매 중단 명령…\"사생활 침해 우려\"(종합)",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224019000051",
-      "category": "문화"
-    },
-    {
-      "title": "The doctor taking on India's healthcare giants to save children",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
-      "category": "사회"
-    },
-    {
-      "title": "SK하이닉스, 내년 AI·반도체 펀드에 13조4천억 출자 결정",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224018000003",
-      "category": "경제"
-    },
-    {
-      "title": "[연합뉴스 이 시각 헤드라인] - 07:30",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224012700011",
-      "category": "문화"
-    },
-    {
-      "title": "송파 석촌호수서 새해 카운트다운…공연·불꽃쇼·레이저쇼",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224015500004",
-      "category": "문화"
-    },
-    {
-      "title": "뉴욕증시, 기술주 강세에 반등…엔비디아 4%↑·앤트로픽 11%↑(종합)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224007751072",
-      "category": "경제"
-    },
-    {
-      "title": "서초구, 행안부 지자체 재정분석서 '최우수'…재정포상 5억 확보",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224013200004",
-      "category": "문화"
-    },
-    {
-      "title": "[신간] 성실한 헛걸음에 보내는 위로…'스스로 고난에 처하사'",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261223144000005",
-      "category": "문화"
-    },
-    {
-      "title": "美 희토류주, 中 금수설에 급등했다 휴전 연장에 급랭",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224011500009",
-      "category": "경제"
-    },
-    {
-      "title": "[오늘의 국회일정](24일·목)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261223174800001",
-      "category": "정치"
-    },
-    {
-      "title": "[팩트체크] \"무료샘플\" 믿었다가 수십만원…개봉하면 무조건 돈내야한다?",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261223160200518",
-      "category": "사회"
-    },
-    {
-      "title": "\"스페이스X, 내년 엔비디아칩 334조원 구매\"<NYT>",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224008200009",
-      "category": "경제"
-    },
-    {
-      "title": "뉴욕증시, 기술주 강세에 하루 만에 반등…나스닥 1.1%↑",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224007700072",
-      "category": "경제"
-    },
-    {
-      "title": "\"병원서 공부하고 이제 학교가요\" 소아암 환자들의 새 출발",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261223165300530",
-      "category": "사회"
-    },
-    {
-      "title": "[코스피·코스닥 전 거래일(23일) 주요공시]",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261223170800008",
-      "category": "경제"
-    },
-    {
-      "title": "국힘 박성훈, '보험 불완전판매 방지' 법안 발의",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261223121300001",
-      "category": "정치"
-    },
-    {
-      "title": "대형마트·이커머스, 연말 홈파티 먹거리전…\"최대 50% 할인\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261223144400030",
-      "category": "문화"
-    },
-    {
-      "title": "신세계百 센텀시티서 '신인감독 김연경2' 팝업…라커룸 재현",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261223148500030",
-      "category": "문화"
-    },
-    {
-      "title": "노브랜드, '세스크멘슬'과 협업…샤퀴테리 활용 식품 7종 출시",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261223150900030",
-      "category": "문화"
-    },
-    {
-      "title": "소비심리 석달째 후퇴…집값 상승 기대 9개월만에 최대폭 하락",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261223156900002",
-      "category": "경제"
-    },
-    {
-      "title": "서울 거리공연 '구석구석 라이브' 올해 2천회·13만명 관람",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261223161600004",
-      "category": "문화"
-    },
-    {
-      "title": "[샷!] 버스 속 산타, 절 마당의 트리…뜻밖의 '메리 크리스마스!'",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261223091100505",
-      "category": "문화"
-    },
-    {
-      "title": "국제유가, 트럼프 '당장 이란 공격 계획없다' 발언에 3%대 급락",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224006000072",
-      "category": "경제"
-    },
-    {
-      "title": "BBC appeals to UN against Iran after being called 'military target'",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cm5yy3yleev6o?at_medium=RSS&at_campaign=rss",
-      "category": "문화"
-    },
-    {
-      "title": "국힘, 오늘 공주서 최고위…장동혁, 탄핵규탄 국토대장정 동참",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261223183300001",
-      "category": "정치"
-    },
-    {
-      "title": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.yna.co.kr/view/AKR20261224171451098",
       "category": "국제"
     },
     {
-      "title": "포스텍 학생총회서 대법원장 탄핵소추 규탄 결의안 가결(종합)",
+      "title": "월리스 전 영국 국방, 러 군사법원서 '테러 혐의' 기소",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224003700053",
-      "category": "정치"
-    },
-    {
-      "title": "Translator used local dialects in Welsh-dubbed Star Wars",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c6800r0kv7xvo?at_medium=RSS&at_campaign=rss",
-      "category": "문화"
-    },
-    {
-      "title": "젤렌스키, 교황과 통화…\"러 공격 피해 애도에 감사\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224003300109",
-      "category": "문화"
-    },
-    {
-      "title": "\"보석·주류업체도 AI칩을?…美반도체 밀거래에 중국군 그림자\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224002800071",
-      "category": "경제"
-    },
-    {
-      "title": "Five of Clint Eastwood's essential films and how to watch them",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c64ggdnn21peo?at_medium=RSS&at_campaign=rss",
-      "category": "문화"
-    },
-    {
-      "title": "Primary school placed in special measures over safeguarding concerns",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c8044pg2lnrwo?at_medium=RSS&at_campaign=rss",
-      "category": "사회"
-    },
-    {
-      "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.yna.co.kr/view/AKR20261225001700085",
       "category": "국제"
     },
     {
-      "title": "Farage to receive state-funded armed security after increase in threats",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cmlyy60kv0vyo?at_medium=RSS&at_campaign=rss",
-      "category": "정치"
-    },
-    {
-      "title": "Charli XCX denies 'hurtful' claims she ripped off another artist",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cqpvv2wezz1po?at_medium=RSS&at_campaign=rss",
-      "category": "문화"
-    },
-    {
-      "title": "Burnham says government did not buckle in Stormont budget negotiations",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c61wwn10n12eo?at_medium=RSS&at_campaign=rss",
-      "category": "정치"
-    },
-    {
-      "title": "전남대 학생총회서 曺 탄핵소추 규탄 의결…91％ 찬성(종합)",
+      "title": "美 경유가격 갤런당 5달러 아래로…7월 이후 처음",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261223179951054",
-      "category": "정치"
+      "url": "https://www.yna.co.kr/view/AKR20261225001500072",
+      "category": "국제"
     },
     {
-      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-      "category": "문화"
-    },
-    {
-      "title": "[사이테크+] \"AI가 만들어낸 가짜 논문, 진짜 과학 논문에 다수 인용돼\"",
+      "title": "백악관에 CIA 험담한 트럼프 충성파…CIA 국장 \"널 파멸시킬 것\"",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261223084500009",
-      "category": "문화"
+      "url": "https://www.yna.co.kr/view/AKR20261225001200071",
+      "category": "국제"
     },
     {
-      "title": "Track UK's latest migration numbers - net migration, visas, asylum and small boats",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c70989jrdweo?at_medium=RSS&at_campaign=rss",
-      "category": "정치"
-    },
-    {
-      "title": "'탄핵규탄' 학생총회 확산…결의안 채택 대학 16곳으로(종합3보)",
+      "title": "\"위기 감당할 여유 없어\"…벨기에 연정 붕괴에 국왕까지 호소",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261223087853004",
-      "category": "정치"
+      "url": "https://www.yna.co.kr/view/AKR20261225001100098",
+      "category": "국제"
     },
     {
-      "title": "편가르는 정치에 거리 둔 대학생들…국회 앞 '공존'을 말하다",
+      "title": "\"백악관 연회장 공사중 과거 '美대통령 벙커' 위치 드러나\"",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261223186500004",
-      "category": "정치"
+      "url": "https://www.yna.co.kr/view/AKR20261225000900071",
+      "category": "국제"
     },
     {
-      "title": "£125m fund to reopen empty shops and buildings",
+      "title": "Council seeks to reassure people over bank details request",
       "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cqy889lv3pd8o?at_medium=RSS&at_campaign=rss",
-      "category": "정치"
-    },
-    {
-      "title": "Church denies backing Reform UK by allowing filming",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cvrll8yn4pl6o?at_medium=RSS&at_campaign=rss",
-      "category": "정치"
-    },
-    {
-      "title": "'Camera captures a lot if you allow it': Eastwood on being an introvert",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/videos/c8e33z3yg1d4o?at_medium=RSS&at_campaign=rss",
-      "category": "문화"
-    },
-    {
-      "title": "Pet owners given more information on vet costs as reforms kick in",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/c90kk8n5yxm0o?at_medium=RSS&at_campaign=rss",
       "category": "경제"
     },
     {
-      "title": "국회 앞 집결한 '탄핵규탄' 대학생들…사고 없이 마무리(종합)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261223181051004",
-      "category": "정치"
+      "title": "Hollywood stunt co-ordinator on his dream job",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ck5yyx31z25do?at_medium=RSS&at_campaign=rss",
+      "category": "문화"
     },
     {
-      "title": "뉴욕증시, PCE 소화하며 상승 출발",
+      "title": "시리아 수도 다마스쿠스서 차량 폭발…3명 사망·7명 부상",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224000300009",
+      "url": "https://www.yna.co.kr/view/AKR20261225000800079",
+      "category": "국제"
+    },
+    {
+      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+      "category": "국제"
+    },
+    {
+      "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
       "category": "경제"
+    },
+    {
+      "title": "마크롱, 이란 대통령에 \"프랑스 겨냥 적대행위 중단해야\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261225000600081",
+      "category": "국제"
     }
   ]
 }
